@@ -1,0 +1,6 @@
+checagem,ok,detalhe
+Sem nulos nas colunas-chave,True,0 nulos
+Sem linhas duplicadas,True,0 duplicadas
+Receita = quantidade x preço,True,confere em todas as linhas
+Os 12 meses de 2026 presentes,True,12 meses
+Canais padronizados,True,"canais: ['Loja física', 'Online']"
