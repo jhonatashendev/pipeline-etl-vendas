@@ -1,0 +1,1048 @@
+pedido_id,data,produto,categoria,quantidade,preco_unitario,regiao,cidade,canal
+522,2026-07-24,Caneta esferográfica (cx),Papelaria,3,24.9,Nordeste,Salvador,Online
+67,2026-01-26,Perfume 100ml,Beleza,1,259.9,Centro-Oeste,Brasília,Online
+967,2026-12-13,Tênis de corrida,Esporte,1,399.9,Norte,Manaus,Online
+73,2026-01-10,Teclado mecânico,Eletrônicos,5,349.9,Nordeste,Salvador,ONLINE
+391,2026-05-09,Cadeira de escritório,Casa e Escritório,3,1149.9,Sul,Curitiba,loja fisica
+111,2026-02-23,Perfume 100ml,Beleza,5,259.9,Sudeste,Belo Horizonte,Loja Física
+59,2026-01-02,Tênis de corrida,Esporte,2,399.9,Sudeste,Campinas,loja fisica
+993,2026-12-21,Tênis de corrida,Esporte,2,399.9,Sudeste,Belo Horizonte,Loja Física
+633,2026-08-24,Mesa de escritório,Casa e Escritório,3,899.9,Nordeste,Salvador,Online
+925,2026-11-19,Mochila,Esporte,3,219.9,Centro-Oeste,Goiânia,Online
+466,2026-06-19,Notebook,Eletrônicos,3,2899.9,Nordeste,Recife,loja fisica
+800,2026-10-01,Kit skincare,Beleza,1,149.9,Norte,Manaus,Online
+961,2026-12-07,Notebook,Eletrônicos,5,2899.9,Nordeste,Fortaleza,Loja Física
+756,2026-10-01,Mesa de escritório,Casa e Escritório,1,899.9,Sul,Porto Alegre,online
+341,2026-05-08,Cadeira de escritório,Casa e Escritório,5,1149.9,Norte,Belém,Loja física
+405,2026-06-12,Mouse sem fio,Eletrônicos,3,129.9,Norte,Manaus,loja fisica
+564,2026-07-12,Perfume 100ml,Beleza,4,259.9,Centro-Oeste,Brasília,Online
+77,2026-01-09,Teclado mecânico,Eletrônicos,4,349.9,Norte,Belém,loja fisica
+456,2026-06-16,Tênis de corrida,Esporte,3,399.9,Norte,Manaus,online
+650,2026-08-03,Notebook,Eletrônicos,3,2899.9,Centro-Oeste,Brasília,loja fisica
+703,2026-09-25,Garrafa térmica,Esporte,4,89.9,Sudeste,Campinas,Online
+888,2026-11-09,Luminária LED,Casa e Escritório,1,119.9,Norte,Manaus,Online
+180,2026-03-17,Luminária LED,Casa e Escritório,3,119.9,Nordeste,Salvador,Online
+179,2026-03-23,Monitor 24pol,Eletrônicos,3,899.9,Centro-Oeste,Brasília,Online
+735,2026-09-16,Caneta esferográfica (cx),Papelaria,5,24.9,Centro-Oeste,Brasília,online
+770,2026-10-19,Monitor 24pol,Eletrônicos,5,899.9,Sudeste,Belo Horizonte,loja fisica
+594,2026-08-15,Monitor 24pol,Eletrônicos,2,899.9,Nordeste,Recife,Loja física
+359,2026-05-16,Cadeira de escritório,Casa e Escritório,4,1149.9,Sudeste,Campinas,loja fisica
+826,2026-10-15,Mesa de escritório,Casa e Escritório,1,899.9,Sudeste,Belo Horizonte,Loja Física
+810,2026-10-13,Luminária LED,Casa e Escritório,2,119.9,Sudeste,Belo Horizonte,ONLINE
+1041,2026-12-28,Caneta esferográfica (cx),Papelaria,1,24.9,Nordeste,Recife,Loja Física
+887,2026-11-21,Mesa de escritório,Casa e Escritório,5,899.9,Centro-Oeste,Brasília,ONLINE
+616,2026-08-24,Mochila,Esporte,4,219.9,Norte,Belém,Loja física
+751,2026-09-22,Tênis de corrida,Esporte,2,399.9,Sudeste,Campinas,ONLINE
+99,2026-02-09,Notebook,Eletrônicos,5,2899.9,Norte,Belém,online
+301,2026-04-26,Tênis de corrida,Esporte,5,399.9,Nordeste,Recife,ONLINE
+783,2026-10-05,Teclado mecânico,Eletrônicos,1,349.9,Sudeste,Campinas,online
+701,2026-09-26,Cadeira de escritório,Casa e Escritório,5,1149.9,Norte,Belém,Loja Física
+420,2026-06-21,Notebook,Eletrônicos,4,2899.9,Sul,Curitiba,online
+719,2026-09-21,Teclado mecânico,Eletrônicos,1,349.9,Centro-Oeste,Brasília,online
+618,2026-08-07,Monitor 24pol,Eletrônicos,5,899.9,Norte,Manaus,Loja física
+518,2026-07-17,Mouse sem fio,Eletrônicos,5,129.9,Nordeste,Recife,Online
+558,2026-07-10,Garrafa térmica,Esporte,2,89.9,Centro-Oeste,Brasília,Online
+192,2026-03-12,Luminária LED,Casa e Escritório,1,119.9,Sul,Curitiba,Loja Física
+1022,2026-12-02,Teclado mecânico,Eletrônicos,3,349.9,Sudeste,São Paulo,Loja Física
+976,2026-12-19,Notebook,Eletrônicos,3,2899.9,Sudeste,São Paulo,Loja física
+64,2026-01-11,Monitor 24pol,Eletrônicos,4,899.9,Sul,Porto Alegre,online
+913,2026-11-14,Kit skincare,Beleza,4,149.9,Norte,Belém,Loja Física
+519,2026-07-27,Tênis de corrida,Esporte,3,399.9,Nordeste,Fortaleza,online
+437,2026-06-07,Notebook,Eletrônicos,4,2899.9,Norte,Manaus,online
+992,2026-12-06,Garrafa térmica,Esporte,5,89.9,Nordeste,Salvador,Online
+226,2026-04-01,Caderno pautado,Papelaria,2,34.9,Nordeste,Fortaleza,Loja Física
+364,2026-05-14,Cadeira de escritório,Casa e Escritório,3,1149.9,Centro-Oeste,Goiânia,Loja física
+1006,2026-12-22,Caderno pautado,Papelaria,2,34.9,Nordeste,Recife,online
+579,2026-08-18,Monitor 24pol,Eletrônicos,2,899.9,Centro-Oeste,Brasília,Online
+291,2026-04-20,Cadeira de escritório,Casa e Escritório,2,1149.9,Sudeste,Campinas,Loja Física
+338,2026-05-17,Cadeira de escritório,Casa e Escritório,5,1149.9,Sudeste,Campinas,Loja física
+886,2026-11-04,Perfume 100ml,Beleza,4,259.9,Centro-Oeste,Brasília,online
+438,2026-06-06,Mesa de escritório,Casa e Escritório,5,899.9,Centro-Oeste,Brasília,Loja Física
+331,2026-05-14,Mochila,Esporte,4,219.9,Norte,Belém,loja fisica
+726,2026-09-22,Luminária LED,Casa e Escritório,1,119.9,Sudeste,São Paulo,online
+474,2026-06-08,Teclado mecânico,Eletrônicos,3,349.9,Sul,Curitiba,ONLINE
+711,2026-09-14,Cadeira de escritório,Casa e Escritório,4,1149.9,Sul,Curitiba,online
+155,2026-03-18,Mochila,Esporte,5,219.9,Norte,Belém,loja fisica
+769,2026-10-10,Mouse sem fio,Eletrônicos,4,129.9,Sul,Curitiba,ONLINE
+148,2026-02-20,Notebook,Eletrônicos,3,2899.9,Sul,Curitiba,online
+430,2026-06-22,Mouse sem fio,Eletrônicos,5,129.9,Nordeste,Fortaleza,Loja Física
+48,2026-01-13,Mesa de escritório,Casa e Escritório,4,899.9,Sudeste,Campinas,ONLINE
+682,2026-09-06,Caderno pautado,Papelaria,2,34.9,Sudeste,Belo Horizonte,Loja Física
+497,2026-07-17,Mochila,Esporte,1,219.9,Nordeste,Fortaleza,online
+93,2026-02-08,Kit skincare,Beleza,1,149.9,Nordeste,Fortaleza,ONLINE
+901,2026-11-21,Cadeira de escritório,Casa e Escritório,5,1149.9,Nordeste,Recife,online
+158,2026-03-24,Tênis de corrida,Esporte,1,399.9,Sul,Curitiba,ONLINE
+358,2026-05-25,Luminária LED,Casa e Escritório,5,119.9,Centro-Oeste,Brasília,loja fisica
+877,2026-11-08,Kit skincare,Beleza,5,149.9,Norte,Manaus,ONLINE
+165,2026-03-17,Mochila,Esporte,2,219.9,Sudeste,Belo Horizonte,loja fisica
+792,2026-10-21,Mesa de escritório,Casa e Escritório,3,899.9,Centro-Oeste,Goiânia,online
+878,2026-11-21,Tênis de corrida,Esporte,1,399.9,Sul,Curitiba,Loja física
+975,2026-12-08,Monitor 24pol,Eletrônicos,2,899.9,Nordeste,Fortaleza,Loja Física
+780,2026-10-27,Garrafa térmica,Esporte,3,89.9,Centro-Oeste,Goiânia,ONLINE
+216,2026-03-28,Monitor 24pol,Eletrônicos,1,899.9,Sudeste,São Paulo,Loja Física
+134,2026-02-13,Kit skincare,Beleza,4,149.9,Norte,Belém,loja fisica
+248,2026-04-03,Luminária LED,Casa e Escritório,4,119.9,Sudeste,São Paulo,online
+745,2026-09-27,Cadeira de escritório,Casa e Escritório,5,1149.9,Sudeste,São Paulo,ONLINE
+425,2026-06-02,Garrafa térmica,Esporte,4,89.9,Centro-Oeste,Goiânia,online
+480,2026-06-22,Kit skincare,Beleza,4,149.9,Centro-Oeste,Brasília,loja fisica
+920,2026-11-11,Tênis de corrida,Esporte,4,399.9,Sudeste,Campinas,Loja física
+125,2026-02-04,Notebook,Eletrônicos,4,2899.9,Norte,Manaus,Online
+271,2026-04-27,Kit skincare,Beleza,4,149.9,Norte,Belém,Loja Física
+785,2026-10-28,Notebook,Eletrônicos,1,2899.9,Nordeste,Fortaleza,online
+740,2026-09-28,Notebook,Eletrônicos,4,2899.9,Sudeste,São Paulo,online
+41,2026-01-12,Tênis de corrida,Esporte,5,399.9,Centro-Oeste,Goiânia,Loja Física
+860,2026-11-22,Notebook,Eletrônicos,2,2899.9,Nordeste,Recife,online
+576,2026-08-17,Caderno pautado,Papelaria,3,34.9,Nordeste,Salvador,Loja física
+578,2026-08-10,Tênis de corrida,Esporte,4,399.9,Sudeste,Belo Horizonte,Online
+89,2026-02-03,Kit skincare,Beleza,2,149.9,Sul,Porto Alegre,Loja Física
+164,2026-03-17,Caderno pautado,Papelaria,4,34.9,Nordeste,Fortaleza,online
+304,2026-04-12,Garrafa térmica,Esporte,5,89.9,Norte,Belém,ONLINE
+622,2026-08-26,Garrafa térmica,Esporte,2,89.9,Centro-Oeste,Goiânia,ONLINE
+1037,2026-12-05,Perfume 100ml,Beleza,3,259.9,Norte,Belém,Online
+407,2026-06-12,Mochila,Esporte,2,219.9,Sul,Porto Alegre,Online
+712,2026-09-01,Cadeira de escritório,Casa e Escritório,1,1149.9,Norte,Belém,Loja física
+1039,2026-12-08,Monitor 24pol,Eletrônicos,4,899.9,Norte,Manaus,ONLINE
+631,2026-08-16,Notebook,Eletrônicos,5,2899.9,Nordeste,Salvador,Online
+647,2026-08-18,Notebook,Eletrônicos,5,2899.9,Sul,Curitiba,Loja Física
+754,2026-10-01,Teclado mecânico,Eletrônicos,4,349.9,Sul,Porto Alegre,online
+1027,2026-12-04,Tênis de corrida,Esporte,5,399.9,Sul,Curitiba,Loja Física
+34,2026-01-24,Kit skincare,Beleza,3,149.9,Centro-Oeste,Brasília,Loja Física
+546,2026-07-06,Cadeira de escritório,Casa e Escritório,3,1149.9,Sul,Porto Alegre,online
+354,2026-05-02,Mochila,Esporte,1,219.9,Centro-Oeste,Goiânia,Loja Física
+238,2026-04-18,Mouse sem fio,Eletrônicos,4,129.9,Nordeste,Salvador,online
+962,2026-12-18,Luminária LED,Casa e Escritório,4,119.9,Centro-Oeste,Brasília,loja fisica
+284,2026-04-28,Caneta esferográfica (cx),Papelaria,1,24.9,Centro-Oeste,Brasília,Loja Física
+990,2026-12-18,Tênis de corrida,Esporte,2,399.9,Norte,Manaus,ONLINE
+983,2026-12-13,Perfume 100ml,Beleza,1,259.9,Sudeste,Belo Horizonte,Loja Física
+116,2026-02-28,Notebook,Eletrônicos,2,2899.9,Sul,Curitiba,Loja física
+641,2026-08-11,Garrafa térmica,Esporte,5,89.9,Sul,Curitiba,Loja física
+18,2026-01-16,Tênis de corrida,Esporte,4,399.9,Sul,Porto Alegre,Loja Física
+225,2026-03-03,Caderno pautado,Papelaria,4,34.9,Sudeste,Belo Horizonte,Online
+791,2026-10-26,Tênis de corrida,Esporte,3,399.9,Norte,Belém,Loja Física
+154,2026-03-11,Mouse sem fio,Eletrônicos,3,129.9,Centro-Oeste,Goiânia,loja fisica
+473,2026-06-19,Teclado mecânico,Eletrônicos,3,349.9,Nordeste,Recife,online
+986,2026-12-23,Cadeira de escritório,Casa e Escritório,2,1149.9,Centro-Oeste,Brasília,Loja Física
+288,2026-04-04,Monitor 24pol,Eletrônicos,1,899.9,Nordeste,Recife,loja fisica
+414,2026-06-12,Mochila,Esporte,5,219.9,Norte,Belém,online
+600,2026-08-04,Mochila,Esporte,3,219.9,Centro-Oeste,Brasília,Loja física
+862,2026-11-04,Garrafa térmica,Esporte,2,89.9,Centro-Oeste,Brasília,Online
+939,2026-11-01,Garrafa térmica,Esporte,3,89.9,Sul,Porto Alegre,loja fisica
+1028,2026-12-22,Mouse sem fio,Eletrônicos,5,129.9,Nordeste,Recife,Loja Física
+646,2026-08-06,Cadeira de escritório,Casa e Escritório,4,1149.9,Sudeste,Belo Horizonte,Loja Física
+153,2026-03-06,Mochila,Esporte,1,219.9,Centro-Oeste,Goiânia,Online
+482,2026-06-13,Cadeira de escritório,Casa e Escritório,3,1149.9,Centro-Oeste,Goiânia,Loja Física
+476,2026-06-01,Monitor 24pol,Eletrônicos,5,899.9,Sul,Porto Alegre,Loja Física
+90,2026-02-11,Garrafa térmica,Esporte,1,89.9,Sul,Porto Alegre,loja fisica
+266,2026-04-08,Mouse sem fio,Eletrônicos,5,129.9,Norte,Belém,Loja Física
+594,2026-08-15,Monitor 24pol,Eletrônicos,2,899.9,Nordeste,Recife,Loja física
+738,2026-09-03,Cadeira de escritório,Casa e Escritório,5,1149.9,Sudeste,Belo Horizonte,Online
+31,2026-01-20,Tênis de corrida,Esporte,5,399.9,Nordeste,Salvador,ONLINE
+784,2026-10-03,Caneta esferográfica (cx),Papelaria,2,24.9,Norte,Belém,Online
+842,2026-10-19,Caneta esferográfica (cx),Papelaria,4,24.9,Sudeste,São Paulo,Online
+571,2026-08-26,Notebook,Eletrônicos,3,2899.9,Sul,Curitiba,ONLINE
+103,2026-02-24,Monitor 24pol,Eletrônicos,2,899.9,Sudeste,Belo Horizonte,online
+666,2026-09-27,Caderno pautado,Papelaria,5,34.9,Sul,Porto Alegre,ONLINE
+363,2026-05-28,Tênis de corrida,Esporte,3,399.9,Sul,Curitiba,loja fisica
+973,2026-12-16,Caneta esferográfica (cx),Papelaria,1,24.9,Centro-Oeste,Goiânia,online
+542,2026-07-06,Notebook,Eletrônicos,3,2899.9,Nordeste,Fortaleza,loja fisica
+212,2026-03-22,Mouse sem fio,Eletrônicos,4,129.9,Sul,Porto Alegre,loja fisica
+583,2026-08-25,Kit skincare,Beleza,3,149.9,Nordeste,Fortaleza,ONLINE
+71,2026-01-19,Monitor 24pol,Eletrônicos,4,899.9,Nordeste,Salvador,loja fisica
+789,2026-10-05,Tênis de corrida,Esporte,2,399.9,Nordeste,Salvador,online
+36,2026-01-07,Luminária LED,Casa e Escritório,2,119.9,Sudeste,Belo Horizonte,online
+581,2026-08-22,Mouse sem fio,Eletrônicos,2,129.9,Centro-Oeste,Goiânia,ONLINE
+468,2026-06-06,Notebook,Eletrônicos,5,2899.9,Norte,Belém,online
+739,2026-09-26,Luminária LED,Casa e Escritório,5,119.9,Centro-Oeste,Goiânia,ONLINE
+969,2026-12-28,Luminária LED,Casa e Escritório,1,119.9,Norte,Belém,ONLINE
+139,2026-02-26,Mouse sem fio,Eletrônicos,2,129.9,Nordeste,Recife,online
+373,2026-05-02,Monitor 24pol,Eletrônicos,5,899.9,Centro-Oeste,Goiânia,loja fisica
+840,2026-10-01,Notebook,Eletrônicos,3,2899.9,Norte,Belém,Loja física
+678,2026-09-24,Mouse sem fio,Eletrônicos,1,129.9,Sul,Curitiba,Online
+254,2026-04-03,Tênis de corrida,Esporte,2,399.9,Sudeste,São Paulo,Online
+595,2026-08-10,Caderno pautado,Papelaria,5,34.9,Sudeste,São Paulo,online
+586,2026-08-02,Notebook,Eletrônicos,5,2899.9,Centro-Oeste,Brasília,loja fisica
+844,2026-10-04,Caneta esferográfica (cx),Papelaria,1,24.9,Centro-Oeste,Brasília,Loja Física
+105,2026-02-27,Luminária LED,Casa e Escritório,4,119.9,Norte,Manaus,online
+830,2026-10-19,Kit skincare,Beleza,1,149.9,Sudeste,São Paulo,ONLINE
+699,2026-09-23,Kit skincare,Beleza,2,149.9,Centro-Oeste,Brasília,online
+294,2026-04-12,Perfume 100ml,Beleza,4,259.9,Nordeste,Recife,Loja física
+56,2026-01-04,Tênis de corrida,Esporte,4,399.9,Sudeste,São Paulo,Online
+307,2026-04-27,Mesa de escritório,Casa e Escritório,5,899.9,Norte,Manaus,Loja Física
+75,2026-01-22,Notebook,Eletrônicos,5,2899.9,Nordeste,Salvador,Online
+997,2026-12-20,Caneta esferográfica (cx),Papelaria,2,24.9,Norte,Manaus,Loja física
+935,2026-11-01,Notebook,Eletrônicos,1,2899.9,Norte,Belém,ONLINE
+237,2026-04-15,Mouse sem fio,Eletrônicos,4,129.9,Sul,Curitiba,loja fisica
+320,2026-05-22,Mesa de escritório,Casa e Escritório,1,899.9,Sudeste,Belo Horizonte,online
+171,2026-03-20,Garrafa térmica,Esporte,3,89.9,Sudeste,São Paulo,ONLINE
+156,2026-03-07,Garrafa térmica,Esporte,2,89.9,Sudeste,Campinas,Loja Física
+68,2026-01-19,Notebook,Eletrônicos,2,0.0,Sul,Porto Alegre,Online
+447,2026-06-23,Kit skincare,Beleza,3,149.9,Centro-Oeste,Goiânia,loja fisica
+337,2026-05-14,Monitor 24pol,Eletrônicos,4,899.9,Sul,Curitiba,online
+734,2026-09-12,Monitor 24pol,Eletrônicos,4,899.9,Centro-Oeste,Goiânia,loja fisica
+261,2026-04-19,Kit skincare,Beleza,1,149.9,Nordeste,Recife,loja fisica
+673,2026-09-01,Perfume 100ml,Beleza,3,259.9,Sudeste,Belo Horizonte,online
+827,2026-10-08,Kit skincare,Beleza,1,149.9,Centro-Oeste,Goiânia,Online
+601,2026-08-03,Mochila,Esporte,3,219.9,Nordeste,Recife,loja fisica
+880,2026-11-18,Caderno pautado,Papelaria,3,34.9,Nordeste,Recife,Online
+16,2026-01-07,Cadeira de escritório,Casa e Escritório,1,1149.9,Sul,Curitiba,ONLINE
+693,2026-09-08,Teclado mecânico,Eletrônicos,3,349.9,Nordeste,Fortaleza,Loja física
+386,2026-05-01,Perfume 100ml,Beleza,1,259.9,Centro-Oeste,Brasília,online
+432,2026-06-17,Caderno pautado,Papelaria,3,34.9,Norte,Manaus,ONLINE
+147,2026-02-17,Notebook,Eletrônicos,5,2899.9,Sudeste,Belo Horizonte,ONLINE
+625,2026-08-18,Mochila,Esporte,3,219.9,Norte,Belém,Online
+727,2026-09-06,Kit skincare,Beleza,5,149.9,Sudeste,São Paulo,Online
+669,2026-09-20,Mouse sem fio,Eletrônicos,2,129.9,Centro-Oeste,Brasília,loja fisica
+991,2026-12-06,Kit skincare,Beleza,3,149.9,Norte,Belém,online
+597,2026-08-22,Mochila,Esporte,4,219.9,Sul,Curitiba,Loja Física
+66,2026-01-11,Kit skincare,Beleza,2,149.9,Centro-Oeste,Goiânia,Online
+867,2026-11-22,Mesa de escritório,Casa e Escritório,4,899.9,Sul,Curitiba,Online
+245,2026-04-14,Tênis de corrida,Esporte,5,399.9,Sudeste,Belo Horizonte,loja fisica
+832,2026-10-03,Notebook,Eletrônicos,2,2899.9,Sul,Porto Alegre,ONLINE
+326,2026-05-02,Luminária LED,Casa e Escritório,4,119.9,Norte,Belém,loja fisica
+596,2026-08-21,Mouse sem fio,Eletrônicos,5,129.9,Norte,Manaus,loja fisica
+615,2026-08-16,Kit skincare,Beleza,5,149.9,Sul,Curitiba,loja fisica
+222,2026-03-09,Monitor 24pol,Eletrônicos,4,899.9,Norte,Manaus,loja fisica
+974,2026-12-25,Mochila,Esporte,2,219.9,Centro-Oeste,Goiânia,online
+512,2026-07-25,Caneta esferográfica (cx),Papelaria,2,24.9,Nordeste,Salvador,online
+814,2026-10-22,Mesa de escritório,Casa e Escritório,5,899.9,Sudeste,São Paulo,online
+951,2026-12-14,Garrafa térmica,Esporte,4,89.9,Nordeste,Salvador,online
+706,2026-09-20,Kit skincare,Beleza,3,149.9,Nordeste,Recife,ONLINE
+403,2026-06-17,Garrafa térmica,Esporte,5,89.9,Sul,Porto Alegre,Loja física
+636,2026-08-20,Luminária LED,Casa e Escritório,3,119.9,Nordeste,Recife,ONLINE
+863,2026-11-27,Monitor 24pol,Eletrônicos,3,899.9,Norte,Manaus,ONLINE
+593,2026-08-20,Mochila,Esporte,2,219.9,Norte,Belém,Loja Física
+822,2026-10-02,Perfume 100ml,Beleza,1,259.9,Nordeste,Fortaleza,ONLINE
+612,2026-08-17,Mouse sem fio,Eletrônicos,5,129.9,Centro-Oeste,Brasília,online
+14,2026-01-21,Notebook,Eletrônicos,3,2899.9,Nordeste,Recife,Loja física
+585,2026-08-08,Perfume 100ml,Beleza,4,259.9,Sul,Curitiba,online
+821,2026-10-24,Tênis de corrida,Esporte,2,399.9,Centro-Oeste,Brasília,Online
+523,2026-07-13,Notebook,Eletrônicos,4,2899.9,Nordeste,Recife,loja fisica
+613,2026-08-20,Garrafa térmica,Esporte,3,89.9,Centro-Oeste,Brasília,Loja Física
+215,2026-03-15,Mochila,Esporte,3,219.9,Sul,Curitiba,Online
+817,2026-10-19,Perfume 100ml,Beleza,2,259.9,Centro-Oeste,Brasília,Loja Física
+78,2026-02-13,Monitor 24pol,Eletrônicos,1,899.9,Centro-Oeste,Brasília,Loja Física
+782,2026-10-10,Cadeira de escritório,Casa e Escritório,5,1149.9,Norte,Manaus,online
+509,2026-07-09,Tênis de corrida,Esporte,1,399.9,Nordeste,Fortaleza,Loja Física
+538,2026-07-24,Garrafa térmica,Esporte,3,89.9,Centro-Oeste,Brasília,Loja física
+540,2026-07-28,Tênis de corrida,Esporte,3,399.9,Centro-Oeste,Brasília,ONLINE
+163,2026-03-23,Cadeira de escritório,Casa e Escritório,4,1149.9,Sul,Curitiba,Online
+741,2026-09-12,Cadeira de escritório,Casa e Escritório,3,1149.9,Nordeste,Recife,online
+478,2026-06-27,Caderno pautado,Papelaria,5,34.9,Sudeste,São Paulo,online
+629,2026-08-05,Teclado mecânico,Eletrônicos,2,349.9,Sudeste,São Paulo,Online
+733,2026-09-18,Tênis de corrida,Esporte,2,399.9,Norte,Manaus,online
+1021,2026-12-10,Mochila,Esporte,4,219.9,Sul,Porto Alegre,Loja Física
+287,2026-04-02,Luminária LED,Casa e Escritório,3,119.9,Centro-Oeste,Brasília,Loja Física
+346,2026-05-12,Garrafa térmica,Esporte,4,89.9,Sul,Curitiba,loja fisica
+696,2026-09-09,Tênis de corrida,Esporte,5,399.9,Norte,Belém,Loja Física
+286,2026-04-25,Perfume 100ml,Beleza,1,259.9,Nordeste,Salvador,Loja física
+797,2026-10-11,Teclado mecânico,Eletrônicos,5,349.9,Nordeste,Recife,Online
+524,2026-07-22,Kit skincare,Beleza,5,149.9,Norte,Manaus,ONLINE
+128,2026-02-20,Garrafa térmica,Esporte,1,89.9,Sul,Porto Alegre,Loja física
+375,2026-05-19,Notebook,Eletrônicos,4,2899.9,Centro-Oeste,Brasília,Loja física
+924,2026-11-20,Caneta esferográfica (cx),Papelaria,4,24.9,Sul,Curitiba,Loja Física
+402,2026-06-24,Monitor 24pol,Eletrônicos,5,899.9,Centro-Oeste,Goiânia,loja fisica
+12,2026-01-28,Monitor 24pol,Eletrônicos,5,899.9,Sul,Curitiba,online
+334,2026-05-24,Tênis de corrida,Esporte,1,399.9,Sul,Porto Alegre,online
+679,2026-09-25,Perfume 100ml,Beleza,4,259.9,Nordeste,Fortaleza,loja fisica
+898,2026-11-13,Perfume 100ml,Beleza,5,259.9,Sudeste,Campinas,Loja Física
+113,2026-02-10,Garrafa térmica,Esporte,1,89.9,Nordeste,Salvador,Online
+281,2026-04-08,Caderno pautado,Papelaria,5,34.9,Sul,Curitiba,loja fisica
+421,2026-06-25,Kit skincare,Beleza,3,149.9,Centro-Oeste,Brasília,Online
+736,2026-09-09,Tênis de corrida,Esporte,3,399.9,Sudeste,São Paulo,Loja física
+635,2026-08-19,Caderno pautado,Papelaria,3,34.9,Norte,Belém,loja fisica
+463,2026-06-24,Garrafa térmica,Esporte,5,89.9,Sul,Porto Alegre,online
+1016,2026-12-24,Teclado mecânico,Eletrônicos,4,349.9,Norte,Manaus,Loja Física
+239,2026-04-05,Notebook,Eletrônicos,4,2899.9,Norte,Belém,online
+399,2026-06-22,Cadeira de escritório,Casa e Escritório,1,1149.9,Centro-Oeste,Goiânia,Loja física
+189,2026-03-08,Teclado mecânico,Eletrônicos,1,349.9,Sudeste,Campinas,online
+323,2026-05-10,Teclado mecânico,Eletrônicos,4,349.9,Sudeste,Belo Horizonte,Loja física
+778,2026-10-24,Mochila,Esporte,5,219.9,Sul,Curitiba,Online
+658,2026-08-18,Cadeira de escritório,Casa e Escritório,2,1149.9,Nordeste,Recife,Online
+322,2026-05-03,Perfume 100ml,Beleza,4,259.9,Sul,Curitiba,Loja Física
+37,2026-01-06,Cadeira de escritório,Casa e Escritório,2,1149.9,Sudeste,São Paulo,ONLINE
+483,2026-07-09,Teclado mecânico,Eletrônicos,5,349.9,Sudeste,Belo Horizonte,Loja Física
+504,2026-07-10,Notebook,Eletrônicos,4,2899.9,Sudeste,Belo Horizonte,Online
+263,2026-04-26,Perfume 100ml,Beleza,2,259.9,Norte,Manaus,ONLINE
+657,2026-08-24,Caneta esferográfica (cx),Papelaria,4,24.9,Sudeste,São Paulo,ONLINE
+255,2026-04-15,Caderno pautado,Papelaria,2,34.9,Sul,Curitiba,online
+716,2026-09-05,Monitor 24pol,Eletrônicos,5,899.9,Nordeste,Salvador,Online
+400,2026-06-07,Mesa de escritório,Casa e Escritório,1,899.9,Sudeste,Belo Horizonte,loja fisica
+355,2026-05-02,Mesa de escritório,Casa e Escritório,1,899.9,Sudeste,Campinas,Loja física
+229,2026-04-26,Caneta esferográfica (cx),Papelaria,5,24.9,Centro-Oeste,Brasília,ONLINE
+240,2026-04-01,Tênis de corrida,Esporte,4,399.9,Nordeste,Recife,ONLINE
+63,2026-01-22,Monitor 24pol,Eletrônicos,4,899.9,Centro-Oeste,Goiânia,Loja Física
+653,2026-08-02,Kit skincare,Beleza,3,149.9,Norte,Manaus,online
+521,2026-07-28,Kit skincare,Beleza,3,149.9,Norte,Manaus,loja fisica
+475,2026-06-17,Kit skincare,Beleza,1,149.9,Centro-Oeste,Brasília,ONLINE
+953,2026-12-21,Monitor 24pol,Eletrônicos,5,899.9,Sudeste,Belo Horizonte,online
+664,2026-09-10,Tênis de corrida,Esporte,1,399.9,Norte,Manaus,loja fisica
+767,2026-10-28,Mouse sem fio,Eletrônicos,1,129.9,Centro-Oeste,Goiânia,Loja física
+194,2026-03-27,Tênis de corrida,Esporte,5,399.9,Sul,Porto Alegre,Online
+683,2026-09-14,Cadeira de escritório,Casa e Escritório,2,1149.9,Centro-Oeste,Brasília,ONLINE
+428,2026-06-19,Mesa de escritório,Casa e Escritório,3,899.9,Nordeste,Recife,Loja física
+766,2026-10-28,Perfume 100ml,Beleza,5,259.9,Sul,Curitiba,Loja Física
+695,2026-09-04,Tênis de corrida,Esporte,5,399.9,Sul,Porto Alegre,ONLINE
+190,2026-03-13,Notebook,Eletrônicos,2,2899.9,Centro-Oeste,Brasília,ONLINE
+348,2026-05-28,Kit skincare,Beleza,1,149.9,Norte,Manaus,ONLINE
+35,2026-01-18,Notebook,Eletrônicos,3,2899.9,Norte,Belém,loja fisica
+210,2026-03-05,Notebook,Eletrônicos,3,2899.9,Centro-Oeste,Brasília,Loja Física
+761,2026-10-23,Monitor 24pol,Eletrônicos,5,899.9,Centro-Oeste,Goiânia,ONLINE
+994,2026-12-17,Monitor 24pol,Eletrônicos,5,899.9,Nordeste,Fortaleza,loja fisica
+308,2026-04-12,Mochila,Esporte,4,219.9,Nordeste,Fortaleza,Loja Física
+274,2026-04-02,Luminária LED,Casa e Escritório,2,119.9,Norte,Manaus,ONLINE
+181,2026-03-08,Notebook,Eletrônicos,4,2899.9,Norte,Manaus,loja fisica
+137,2026-02-04,Tênis de corrida,Esporte,1,399.9,Nordeste,Recife,ONLINE
+290,2026-04-06,Monitor 24pol,Eletrônicos,5,899.9,Nordeste,Fortaleza,Loja física
+677,2026-09-11,Mochila,Esporte,5,219.9,Sudeste,São Paulo,loja fisica
+380,2026-05-13,Teclado mecânico,Eletrônicos,2,349.9,Sul,Porto Alegre,ONLINE
+697,2026-09-24,Monitor 24pol,Eletrônicos,4,899.9,Centro-Oeste,Goiânia,Loja física
+916,2026-11-26,Perfume 100ml,Beleza,5,259.9,Sul,Porto Alegre,ONLINE
+715,2026-09-24,Cadeira de escritório,Casa e Escritório,2,1149.9,Nordeste,Fortaleza,Loja Física
+672,2026-09-21,Teclado mecânico,Eletrônicos,2,349.9,Centro-Oeste,Brasília,Loja Física
+956,2026-12-22,Tênis de corrida,Esporte,4,399.9,Norte,Belém,Loja Física
+875,2026-11-04,Mouse sem fio,Eletrônicos,4,129.9,Sul,Porto Alegre,loja fisica
+537,2026-07-10,Teclado mecânico,Eletrônicos,2,349.9,Sudeste,Campinas,Online
+1033,2026-12-16,Cadeira de escritório,Casa e Escritório,5,1149.9,Sul,Curitiba,Online
+43,2026-01-27,Luminária LED,Casa e Escritório,4,119.9,Sul,Porto Alegre,online
+305,2026-04-24,Kit skincare,Beleza,4,149.9,Sul,Curitiba,Loja física
+527,2026-07-23,Cadeira de escritório,Casa e Escritório,3,1149.9,Norte,Manaus,loja fisica
+195,2026-03-11,Luminária LED,Casa e Escritório,3,119.9,Sudeste,São Paulo,loja fisica
+1035,2026-12-27,Perfume 100ml,Beleza,2,259.9,Sul,Porto Alegre,Loja física
+589,2026-08-06,Notebook,Eletrônicos,4,2899.9,Sudeste,São Paulo,online
+300,2026-04-04,Tênis de corrida,Esporte,1,399.9,Norte,Manaus,Loja física
+831,2026-10-20,Mochila,Esporte,1,219.9,Sul,Curitiba,Loja física
+121,2026-02-21,Garrafa térmica,Esporte,4,89.9,Sudeste,São Paulo,loja fisica
+724,2026-09-05,Perfume 100ml,Beleza,3,259.9,Sudeste,Campinas,Loja física
+107,2026-02-07,Caneta esferográfica (cx),Papelaria,2,24.9,Norte,Belém,loja fisica
+114,2026-02-26,Monitor 24pol,Eletrônicos,5,899.9,Centro-Oeste,Brasília,Loja física
+575,2026-08-14,Kit skincare,Beleza,5,149.9,Sul,Curitiba,ONLINE
+396,2026-06-01,Cadeira de escritório,Casa e Escritório,1,1149.9,Nordeste,Fortaleza,loja fisica
+948,2026-12-09,Garrafa térmica,Esporte,2,89.9,Sul,Curitiba,online
+676,2026-09-15,Teclado mecânico,Eletrônicos,4,349.9,Norte,Belém,Loja Física
+768,2026-10-04,Notebook,Eletrônicos,4,2899.9,Sul,Curitiba,Online
+559,2026-07-25,Caderno pautado,Papelaria,4,34.9,Norte,Belém,Loja física
+329,2026-05-17,Tênis de corrida,Esporte,1,399.9,Nordeste,Recife,Loja Física
+525,2026-07-24,Mouse sem fio,Eletrônicos,4,129.9,Nordeste,Salvador,Loja Física
+545,2026-07-18,Caderno pautado,Papelaria,2,34.9,Centro-Oeste,Goiânia,Loja física
+91,2026-02-23,Caderno pautado,Papelaria,1,34.9,Nordeste,Recife,Online
+412,2026-06-10,Caneta esferográfica (cx),Papelaria,2,24.9,Nordeste,Recife,online
+409,2026-06-21,Notebook,Eletrônicos,5,2899.9,Centro-Oeste,Goiânia,loja fisica
+221,2026-03-21,Mouse sem fio,Eletrônicos,3,129.9,Norte,Manaus,online
+526,2026-07-04,Garrafa térmica,Esporte,3,89.9,Centro-Oeste,Brasília,Loja Física
+723,2026-09-02,Caderno pautado,Papelaria,2,34.9,Centro-Oeste,Brasília,Loja Física
+289,2026-04-26,Caderno pautado,Papelaria,1,34.9,Centro-Oeste,Brasília,online
+685,2026-09-05,Kit skincare,Beleza,4,149.9,Centro-Oeste,Brasília,online
+982,2026-12-08,Cadeira de escritório,Casa e Escritório,4,1149.9,Centro-Oeste,Goiânia,Loja Física
+757,2026-10-19,Caneta esferográfica (cx),Papelaria,4,24.9,Sudeste,São Paulo,Loja Física
+619,2026-08-16,Garrafa térmica,Esporte,5,89.9,Norte,Manaus,online
+382,2026-05-27,Tênis de corrida,Esporte,2,399.9,Nordeste,Fortaleza,Online
+54,2026-01-08,Notebook,Eletrônicos,2,2899.9,Sul,Curitiba,loja fisica
+283,2026-04-02,Teclado mecânico,Eletrônicos,1,349.9,Sul,Porto Alegre,Loja física
+704,2026-09-22,Garrafa térmica,Esporte,1,89.9,Nordeste,Fortaleza,loja fisica
+722,2026-09-10,Monitor 24pol,Eletrônicos,5,899.9,Norte,Belém,online
+51,2026-01-23,Garrafa térmica,Esporte,5,89.9,Sul,Porto Alegre,loja fisica
+987,2026-12-01,Monitor 24pol,Eletrônicos,2,899.9,Nordeste,Fortaleza,Online
+989,2026-12-25,Garrafa térmica,Esporte,1,89.9,Sudeste,São Paulo,Online
+296,2026-04-01,Caneta esferográfica (cx),Papelaria,4,24.9,Sudeste,São Paulo,online
+84,2026-02-19,Kit skincare,Beleza,1,149.9,Sudeste,Campinas,loja fisica
+771,2026-10-13,Mochila,Esporte,4,219.9,Norte,Belém,ONLINE
+406,2026-06-24,Cadeira de escritório,Casa e Escritório,3,1149.9,Nordeste,Recife,loja fisica
+491,2026-07-08,Mouse sem fio,Eletrônicos,5,129.9,Sudeste,Belo Horizonte,online
+903,2026-11-08,Perfume 100ml,Beleza,4,259.9,Nordeste,Fortaleza,online
+560,2026-07-25,Cadeira de escritório,Casa e Escritório,1,1149.9,Centro-Oeste,Brasília,ONLINE
+985,2026-12-11,Tênis de corrida,Esporte,2,399.9,Centro-Oeste,Brasília,online
+325,2026-05-23,Cadeira de escritório,Casa e Escritório,2,1149.9,Sudeste,Belo Horizonte,Loja física
+279,2026-04-17,Perfume 100ml,Beleza,5,259.9,Centro-Oeste,Brasília,Loja física
+168,2026-03-11,Caderno pautado,Papelaria,4,34.9,Norte,Belém,loja fisica
+140,2026-02-25,Caderno pautado,Papelaria,5,34.9,Sul,Curitiba,ONLINE
+919,2026-11-24,Garrafa térmica,Esporte,4,89.9,Sudeste,Campinas,Online
+185,2026-03-11,Mochila,Esporte,1,219.9,Centro-Oeste,Brasília,Online
+998,2026-12-01,Cadeira de escritório,Casa e Escritório,3,1149.9,Centro-Oeste,Goiânia,Loja Física
+381,2026-05-15,Mesa de escritório,Casa e Escritório,4,899.9,Nordeste,Salvador,loja fisica
+94,2026-02-04,Caneta esferográfica (cx),Papelaria,1,24.9,Sudeste,São Paulo,online
+845,2026-10-27,Mesa de escritório,Casa e Escritório,2,899.9,Centro-Oeste,Brasília,Loja física
+220,2026-03-07,Garrafa térmica,Esporte,5,89.9,Norte,Manaus,Loja física
+927,2026-11-22,Tênis de corrida,Esporte,4,399.9,Sul,Porto Alegre,online
+513,2026-07-26,Notebook,Eletrônicos,1,2899.9,Norte,Belém,Loja Física
+729,2026-09-28,Perfume 100ml,Beleza,4,259.9,Norte,Belém,Loja Física
+410,2026-06-13,Kit skincare,Beleza,3,149.9,Sul,Porto Alegre,ONLINE
+536,2026-07-23,Mouse sem fio,Eletrônicos,2,129.9,Nordeste,Recife,ONLINE
+725,2026-09-19,Teclado mecânico,Eletrônicos,1,349.9,Centro-Oeste,Goiânia,loja fisica
+464,2026-06-05,Garrafa térmica,Esporte,4,89.9,Centro-Oeste,Goiânia,loja fisica
+311,2026-05-11,Monitor 24pol,Eletrônicos,4,899.9,Sul,Porto Alegre,online
+950,2026-12-10,Garrafa térmica,Esporte,5,89.9,Sudeste,São Paulo,loja fisica
+1018,2026-12-03,Teclado mecânico,Eletrônicos,1,349.9,Nordeste,Salvador,Loja física
+912,2026-11-10,Cadeira de escritório,Casa e Escritório,2,1149.9,Nordeste,Recife,online
+802,2026-10-12,Cadeira de escritório,Casa e Escritório,2,1149.9,Sul,Porto Alegre,online
+609,2026-08-19,Mesa de escritório,Casa e Escritório,3,899.9,Sudeste,Belo Horizonte,online
+651,2026-08-07,Tênis de corrida,Esporte,1,399.9,Norte,Manaus,Online
+815,2026-10-15,Tênis de corrida,Esporte,2,399.9,Norte,Manaus,ONLINE
+327,2026-05-13,Notebook,Eletrônicos,3,2899.9,Nordeste,Salvador,Loja Física
+278,2026-04-14,Caneta esferográfica (cx),Papelaria,4,24.9,Norte,Belém,ONLINE
+667,2026-09-19,Mouse sem fio,Eletrônicos,5,129.9,Sul,Porto Alegre,Online
+977,2026-12-16,Garrafa térmica,Esporte,1,89.9,Sudeste,Belo Horizonte,ONLINE
+214,2026-03-16,Notebook,Eletrônicos,1,2899.9,Sul,Porto Alegre,ONLINE
+965,2026-12-24,Kit skincare,Beleza,5,149.9,Centro-Oeste,Goiânia,Loja física
+662,2026-09-09,Kit skincare,Beleza,1,149.9,Sudeste,São Paulo,loja fisica
+32,2026-01-23,Luminária LED,Casa e Escritório,5,119.9,Sul,Porto Alegre,Loja Física
+577,2026-08-08,Kit skincare,Beleza,4,149.9,Sudeste,Campinas,Online
+885,2026-11-02,Notebook,Eletrônicos,4,2899.9,Norte,Manaus,Online
+1003,2026-12-22,Monitor 24pol,Eletrônicos,1,899.9,Nordeste,Fortaleza,online
+895,2026-11-17,Garrafa térmica,Esporte,5,89.9,Sul,Curitiba,Online
+884,2026-11-10,Mouse sem fio,Eletrônicos,1,129.9,Nordeste,Salvador,Loja Física
+555,2026-07-26,Mesa de escritório,Casa e Escritório,1,899.9,Norte,Manaus,Online
+204,2026-03-09,Luminária LED,Casa e Escritório,3,119.9,Norte,Belém,ONLINE
+25,2026-01-16,Tênis de corrida,Esporte,1,399.9,Norte,Belém,ONLINE
+966,2026-12-21,Cadeira de escritório,Casa e Escritório,3,1149.9,Sul,Curitiba,Loja Física
+946,2026-12-16,Perfume 100ml,Beleza,2,259.9,Sudeste,Campinas,online
+591,2026-08-27,Monitor 24pol,Eletrônicos,1,899.9,Sudeste,Belo Horizonte,online
+136,2026-02-19,Tênis de corrida,Esporte,4,399.9,Sul,Porto Alegre,loja fisica
+803,2026-10-04,Teclado mecânico,Eletrônicos,1,349.9,Sudeste,São Paulo,online
+905,2026-11-07,Perfume 100ml,Beleza,1,259.9,Norte,Belém,online
+804,2026-10-20,Mesa de escritório,Casa e Escritório,3,899.9,Sul,Porto Alegre,Loja física
+448,2026-06-08,Mesa de escritório,Casa e Escritório,4,899.9,Norte,Belém,ONLINE
+118,2026-02-27,Tênis de corrida,Esporte,2,399.9,Centro-Oeste,Goiânia,ONLINE
+58,2026-01-07,Kit skincare,Beleza,4,149.9,Sul,Porto Alegre,online
+45,2026-01-10,Caneta esferográfica (cx),Papelaria,4,24.9,Centro-Oeste,Brasília,ONLINE
+102,2026-02-25,Monitor 24pol,Eletrônicos,4,899.9,Sudeste,Campinas,ONLINE
+232,2026-04-27,Cadeira de escritório,Casa e Escritório,4,1149.9,Norte,Manaus,ONLINE
+732,2026-09-20,Monitor 24pol,Eletrônicos,2,899.9,Sudeste,Campinas,online
+295,2026-04-23,Perfume 100ml,Beleza,1,259.9,Centro-Oeste,Goiânia,Loja Física
+632,2026-08-05,Perfume 100ml,Beleza,2,259.9,Norte,Belém,loja fisica
+429,2026-06-04,Garrafa térmica,Esporte,1,89.9,Norte,Manaus,online
+949,2026-12-20,Cadeira de escritório,Casa e Escritório,5,1149.9,Sul,Curitiba,Loja física
+487,2026-07-24,Garrafa térmica,Esporte,4,89.9,Nordeste,Salvador,online
+684,2026-09-25,Mouse sem fio,Eletrônicos,4,129.9,Nordeste,Salvador,Loja Física
+213,2026-03-09,Kit skincare,Beleza,5,149.9,Sudeste,São Paulo,loja fisica
+9,2026-01-14,Luminária LED,Casa e Escritório,2,119.9,Centro-Oeste,Brasília,online
+385,2026-05-03,Cadeira de escritório,Casa e Escritório,5,1149.9,Nordeste,Salvador,Loja física
+442,2026-06-01,Kit skincare,Beleza,1,149.9,Nordeste,Recife,Online
+109,2026-02-22,Caderno pautado,Papelaria,2,34.9,Centro-Oeste,Brasília,ONLINE
+928,2026-11-12,Caderno pautado,Papelaria,5,34.9,Sudeste,Campinas,loja fisica
+621,2026-08-04,Cadeira de escritório,Casa e Escritório,1,1149.9,Norte,Manaus,online
+360,2026-05-25,Caderno pautado,Papelaria,2,34.9,Sul,Porto Alegre,Loja Física
+177,2026-03-20,Kit skincare,Beleza,4,149.9,Sudeste,São Paulo,online
+793,2026-10-20,Mouse sem fio,Eletrônicos,2,129.9,Sudeste,Belo Horizonte,Loja física
+365,2026-05-14,Cadeira de escritório,Casa e Escritório,5,1149.9,Sul,Curitiba,online
+665,2026-09-05,Luminária LED,Casa e Escritório,3,119.9,Centro-Oeste,Goiânia,Loja Física
+252,2026-04-03,Tênis de corrida,Esporte,5,399.9,Norte,Belém,online
+249,2026-04-15,Mouse sem fio,Eletrônicos,1,129.9,Sul,Curitiba,online
+424,2026-06-07,Monitor 24pol,Eletrônicos,3,899.9,Sudeste,Campinas,Loja Física
+46,2026-01-14,Monitor 24pol,Eletrônicos,2,899.9,Sudeste,São Paulo,online
+160,2026-03-27,Monitor 24pol,Eletrônicos,3,899.9,Sul,Curitiba,Loja Física
+267,2026-04-06,Luminária LED,Casa e Escritório,1,119.9,Sudeste,São Paulo,ONLINE
+321,2026-05-25,Tênis de corrida,Esporte,4,399.9,Norte,Belém,loja fisica
+825,2026-10-01,Caderno pautado,Papelaria,4,34.9,Norte,Manaus,Online
+81,2026-02-07,Cadeira de escritório,Casa e Escritório,3,1149.9,Centro-Oeste,Brasília,Loja Física
+930,2026-11-26,Cadeira de escritório,Casa e Escritório,2,1149.9,Centro-Oeste,Brasília,ONLINE
+343,2026-05-20,Notebook,Eletrônicos,1,2899.9,Nordeste,Salvador,online
+828,2026-10-28,Cadeira de escritório,Casa e Escritório,1,1149.9,Sul,Porto Alegre,loja fisica
+917,2026-11-05,Garrafa térmica,Esporte,1,89.9,Sul,Curitiba,Loja física
+269,2026-04-26,Luminária LED,Casa e Escritório,5,119.9,Centro-Oeste,Brasília,ONLINE
+644,2026-08-03,Caneta esferográfica (cx),Papelaria,1,24.9,Nordeste,Recife,Loja física
+568,2026-08-01,Caderno pautado,Papelaria,4,34.9,Nordeste,Recife,online
+833,2026-10-11,Kit skincare,Beleza,3,149.9,Sudeste,São Paulo,Online
+852,2026-11-27,Notebook,Eletrônicos,2,2899.9,Sudeste,São Paulo,online
+268,2026-04-02,Tênis de corrida,Esporte,4,399.9,Norte,Belém,Loja física
+98,2026-02-21,Mouse sem fio,Eletrônicos,2,129.9,Nordeste,Recife,ONLINE
+929,2026-11-01,Notebook,Eletrônicos,5,2899.9,Sul,Curitiba,Loja física
+959,2026-12-18,Mochila,Esporte,5,219.9,Sudeste,Belo Horizonte,online
+250,2026-04-06,Mesa de escritório,Casa e Escritório,3,899.9,Norte,Belém,loja fisica
+731,2026-09-08,Tênis de corrida,Esporte,1,399.9,Nordeste,Salvador,loja fisica
+19,2026-01-07,Mesa de escritório,Casa e Escritório,1,899.9,Sudeste,Campinas,ONLINE
+870,2026-11-04,Garrafa térmica,Esporte,4,89.9,Sul,Porto Alegre,ONLINE
+624,2026-08-25,Monitor 24pol,Eletrônicos,1,899.9,Norte,Belém,loja fisica
+426,2026-06-13,Cadeira de escritório,Casa e Escritório,1,1149.9,Nordeste,Recife,online
+62,2026-01-19,Kit skincare,Beleza,5,149.9,Nordeste,Salvador,ONLINE
+1024,2026-12-11,Mesa de escritório,Casa e Escritório,2,899.9,Sudeste,Campinas,online
+167,2026-03-01,Mouse sem fio,Eletrônicos,5,129.9,Sudeste,São Paulo,loja fisica
+26,2026-01-20,Cadeira de escritório,Casa e Escritório,1,1149.9,Nordeste,Salvador,Loja Física
+675,2026-09-13,Garrafa térmica,Esporte,3,89.9,Norte,Manaus,Online
+569,2026-08-09,Tênis de corrida,Esporte,4,399.9,Norte,Belém,online
+808,2026-10-07,Notebook,Eletrônicos,2,2899.9,Sul,Curitiba,Loja física
+72,2026-01-19,Cadeira de escritório,Casa e Escritório,3,1149.9,Nordeste,Recife,online
+276,2026-04-11,Luminária LED,Casa e Escritório,5,119.9,Sudeste,Belo Horizonte,Loja física
+999,2026-12-09,Teclado mecânico,Eletrônicos,5,349.9,Sudeste,Campinas,loja fisica
+988,2026-12-14,Mouse sem fio,Eletrônicos,5,129.9,Sudeste,Belo Horizonte,Loja Física
+799,2026-10-05,Mesa de escritório,Casa e Escritório,5,899.9,Sul,Porto Alegre,ONLINE
+170,2026-03-11,Tênis de corrida,Esporte,3,399.9,Centro-Oeste,Brasília,online
+76,2026-01-18,Monitor 24pol,Eletrônicos,1,899.9,Norte,Manaus,loja fisica
+899,2026-11-12,Tênis de corrida,Esporte,2,399.9,Centro-Oeste,Goiânia,loja fisica
+776,2026-10-25,Mesa de escritório,Casa e Escritório,2,899.9,Centro-Oeste,Brasília,loja fisica
+306,2026-04-25,Luminária LED,Casa e Escritório,4,119.9,Centro-Oeste,Brasília,ONLINE
+1017,2026-12-15,Teclado mecânico,Eletrônicos,4,349.9,Sudeste,São Paulo,loja fisica
+377,2026-05-21,Mesa de escritório,Casa e Escritório,2,899.9,Centro-Oeste,Brasília,ONLINE
+384,2026-05-02,Tênis de corrida,Esporte,3,399.9,Centro-Oeste,Brasília,Loja Física
+349,2026-05-11,Monitor 24pol,Eletrônicos,4,899.9,Centro-Oeste,Goiânia,Loja Física
+1026,2026-12-09,Mouse sem fio,Eletrônicos,4,129.9,Sudeste,São Paulo,Loja física
+1040,2026-12-18,Notebook,Eletrônicos,1,2899.9,Norte,Belém,online
+351,2026-05-26,Caneta esferográfica (cx),Papelaria,2,24.9,Nordeste,Fortaleza,ONLINE
+539,2026-07-22,Cadeira de escritório,Casa e Escritório,3,1149.9,Nordeste,Salvador,ONLINE
+645,2026-08-11,Notebook,Eletrônicos,4,2899.9,Norte,Manaus,ONLINE
+836,2026-10-07,Cadeira de escritório,Casa e Escritório,2,1149.9,Sul,Porto Alegre,Online
+922,2026-11-25,Tênis de corrida,Esporte,1,399.9,Norte,Manaus,loja fisica
+69,2026-01-11,Caderno pautado,Papelaria,1,34.9,Sul,Porto Alegre,online
+1030,2026-12-18,Caneta esferográfica (cx),Papelaria,3,24.9,Sul,Curitiba,Loja física
+277,2026-04-26,Mouse sem fio,Eletrônicos,1,129.9,Norte,Belém,Loja física
+149,2026-02-08,Tênis de corrida,Esporte,4,399.9,Nordeste,Recife,Loja Física
+435,2026-06-18,Perfume 100ml,Beleza,5,259.9,Norte,Belém,Loja Física
+379,2026-05-02,Perfume 100ml,Beleza,1,259.9,Norte,Manaus,loja fisica
+490,2026-07-02,Mesa de escritório,Casa e Escritório,3,899.9,Sudeste,Campinas,loja fisica
+176,2026-03-27,Notebook,Eletrônicos,2,2899.9,Sudeste,Belo Horizonte,Online
+453,2026-06-12,Notebook,Eletrônicos,2,2899.9,Sul,Porto Alegre,online
+217,2026-03-14,Monitor 24pol,Eletrônicos,2,899.9,Nordeste,Recife,ONLINE
+510,2026-07-19,Mouse sem fio,Eletrônicos,1,129.9,Sudeste,São Paulo,online
+1036,2026-12-17,Caneta esferográfica (cx),Papelaria,3,24.9,Centro-Oeste,Goiânia,loja fisica
+388,2026-05-03,Cadeira de escritório,Casa e Escritório,1,1149.9,Sul,Curitiba,online
+602,2026-08-15,Tênis de corrida,Esporte,5,399.9,Norte,Manaus,Online
+572,2026-08-16,Garrafa térmica,Esporte,3,89.9,Norte,Manaus,Loja física
+758,2026-10-10,Mochila,Esporte,4,219.9,Sul,Curitiba,ONLINE
+968,2026-12-25,Kit skincare,Beleza,5,149.9,Sul,Porto Alegre,ONLINE
+417,2026-06-26,Garrafa térmica,Esporte,3,89.9,Sul,Curitiba,Loja Física
+178,2026-03-22,Teclado mecânico,Eletrônicos,2,349.9,Centro-Oeste,Goiânia,loja fisica
+643,2026-08-20,Caderno pautado,Papelaria,5,34.9,Nordeste,Recife,ONLINE
+531,2026-07-02,Caneta esferográfica (cx),Papelaria,2,24.9,Norte,Manaus,Loja Física
+1019,2026-12-24,Caderno pautado,Papelaria,3,34.9,Sudeste,Belo Horizonte,online
+203,2026-03-23,Tênis de corrida,Esporte,3,399.9,Sudeste,Belo Horizonte,Online
+459,2026-06-28,Notebook,Eletrônicos,3,2899.9,Centro-Oeste,Brasília,Online
+431,2026-06-05,Mochila,Esporte,2,219.9,Norte,Manaus,online
+963,2026-12-25,Tênis de corrida,Esporte,5,399.9,Norte,Manaus,Online
+911,2026-11-23,Caneta esferográfica (cx),Papelaria,2,24.9,Centro-Oeste,Brasília,Loja física
+4,2026-01-28,Mouse sem fio,Eletrônicos,3,129.9,Centro-Oeste,Brasília,ONLINE
+264,2026-04-13,Notebook,Eletrônicos,5,2899.9,Sul,Porto Alegre,online
+433,2026-06-11,Mouse sem fio,Eletrônicos,5,129.9,Norte,Belém,online
+630,2026-08-14,Notebook,Eletrônicos,4,2899.9,Centro-Oeste,Goiânia,Loja física
+505,2026-07-23,Kit skincare,Beleza,5,149.9,Nordeste,Recife,online
+496,2026-07-10,Teclado mecânico,Eletrônicos,1,349.9,Centro-Oeste,Goiânia,loja fisica
+262,2026-04-28,Perfume 100ml,Beleza,5,259.9,Sudeste,São Paulo,online
+398,2026-06-14,Mochila,Esporte,2,219.9,Centro-Oeste,Brasília,online
+626,2026-08-25,Cadeira de escritório,Casa e Escritório,3,1149.9,Sul,Curitiba,Loja Física
+227,2026-04-14,Tênis de corrida,Esporte,3,399.9,Norte,Manaus,Loja Física
+445,2026-06-24,Kit skincare,Beleza,1,149.9,Centro-Oeste,Brasília,Online
+957,2026-12-24,Notebook,Eletrônicos,1,2899.9,Sul,Porto Alegre,Online
+605,2026-08-01,Garrafa térmica,Esporte,3,89.9,Nordeste,Salvador,Online
+434,2026-06-01,Monitor 24pol,Eletrônicos,1,899.9,Nordeste,Fortaleza,Online
+774,2026-10-24,Cadeira de escritório,Casa e Escritório,2,1149.9,Nordeste,Salvador,Loja física
+201,2026-03-23,Tênis de corrida,Esporte,5,399.9,Centro-Oeste,Brasília,Loja física
+907,2026-11-04,Teclado mecânico,Eletrônicos,2,349.9,Nordeste,Fortaleza,ONLINE
+258,2026-04-23,Caderno pautado,Papelaria,5,34.9,Sul,Porto Alegre,Loja física
+837,2026-10-17,Cadeira de escritório,Casa e Escritório,3,1149.9,Centro-Oeste,Goiânia,loja fisica
+15,2026-01-17,Cadeira de escritório,Casa e Escritório,1,1149.9,Norte,Belém,Online
+230,2026-04-25,Kit skincare,Beleza,1,149.9,Sul,Porto Alegre,Loja Física
+637,2026-08-12,Mouse sem fio,Eletrônicos,2,129.9,Norte,Manaus,online
+477,2026-06-19,Mouse sem fio,Eletrônicos,2,129.9,Nordeste,Recife,ONLINE
+127,2026-02-15,Monitor 24pol,Eletrônicos,1,899.9,Nordeste,Fortaleza,loja fisica
+145,2026-02-19,Mesa de escritório,Casa e Escritório,3,899.9,Norte,Manaus,online
+100,2026-02-12,Teclado mecânico,Eletrônicos,4,349.9,Norte,Manaus,online
+460,2026-06-10,Cadeira de escritório,Casa e Escritório,4,1149.9,Nordeste,Salvador,ONLINE
+508,2026-07-02,Notebook,Eletrônicos,4,2899.9,Nordeste,Fortaleza,Loja Física
+868,2026-11-01,Cadeira de escritório,Casa e Escritório,2,1149.9,Centro-Oeste,Goiânia,Loja Física
+1008,2026-12-17,Mochila,Esporte,5,219.9,Sudeste,Campinas,online
+872,2026-11-09,Cadeira de escritório,Casa e Escritório,2,1149.9,Nordeste,Salvador,Loja física
+688,2026-09-17,Perfume 100ml,Beleza,2,259.9,Sudeste,Campinas,ONLINE
+472,2026-06-27,Notebook,Eletrônicos,4,2899.9,Centro-Oeste,Brasília,Loja física
+317,2026-05-05,Mesa de escritório,Casa e Escritório,4,899.9,Centro-Oeste,Brasília,Loja física
+873,2026-11-17,Caderno pautado,Papelaria,2,34.9,Sul,Porto Alegre,online
+272,2026-04-23,Monitor 24pol,Eletrônicos,3,899.9,Sul,Curitiba,Online
+813,2026-10-17,Caderno pautado,Papelaria,5,34.9,Nordeste,Fortaleza,Online
+124,2027-01-10,Tênis de corrida,Esporte,1,399.9,Sudeste,Campinas,Loja Física
+854,2026-11-19,Garrafa térmica,Esporte,3,89.9,Nordeste,Fortaleza,Loja física
+906,2026-11-18,Garrafa térmica,Esporte,2,89.9,Norte,Belém,ONLINE
+159,2026-03-27,Mouse sem fio,Eletrônicos,2,-1.0,Sudeste,Belo Horizonte,Online
+660,2026-08-10,Mesa de escritório,Casa e Escritório,4,899.9,Nordeste,Fortaleza,online
+318,2026-05-21,Mouse sem fio,Eletrônicos,4,129.9,Centro-Oeste,Goiânia,Online
+169,2026-03-16,Mochila,Esporte,1,219.9,Centro-Oeste,Brasília,Loja Física
+893,2026-11-01,Caderno pautado,Papelaria,1,34.9,Sul,Curitiba,online
+383,2026-05-18,Mouse sem fio,Eletrônicos,1,129.9,Centro-Oeste,Goiânia,ONLINE
+275,2026-04-15,Mochila,Esporte,2,219.9,Nordeste,Salvador,loja fisica
+7,2026-01-02,Tênis de corrida,Esporte,3,399.9,Sudeste,São Paulo,Online
+5,2026-01-28,Luminária LED,Casa e Escritório,5,119.9,Sul,Porto Alegre,loja fisica
+1023,2026-12-17,Caneta esferográfica (cx),Papelaria,1,24.9,Sudeste,Campinas,Loja Física
+418,2026-06-27,Notebook,Eletrônicos,5,2899.9,Sudeste,Belo Horizonte,ONLINE
+211,2026-03-13,Garrafa térmica,Esporte,4,89.9,Sul,Curitiba,Online
+123,2026-02-27,Garrafa térmica,Esporte,4,89.9,Sul,Porto Alegre,Loja Física
+2,2026-01-26,Mouse sem fio,Eletrônicos,1,129.9,Nordeste,Fortaleza,ONLINE
+498,2026-07-25,Caderno pautado,Papelaria,3,34.9,Norte,Manaus,online
+794,2026-10-17,Caderno pautado,Papelaria,4,34.9,Norte,Manaus,Online
+1012,2026-12-10,Mouse sem fio,Eletrônicos,4,129.9,Centro-Oeste,Brasília,ONLINE
+65,2026-01-19,Notebook,Eletrônicos,1,2899.9,Centro-Oeste,Brasília,Loja física
+462,2026-06-13,Luminária LED,Casa e Escritório,2,119.9,Centro-Oeste,Brasília,loja fisica
+312,2026-05-19,Tênis de corrida,Esporte,5,399.9,Sudeste,Belo Horizonte,Loja Física
+932,2026-11-17,Monitor 24pol,Eletrônicos,5,899.9,Sul,Porto Alegre,loja fisica
+101,2026-02-28,Monitor 24pol,Eletrônicos,3,899.9,Sul,Curitiba,Loja Física
+1029,2026-12-09,Perfume 100ml,Beleza,1,259.9,Sudeste,São Paulo,loja fisica
+847,2026-10-05,Garrafa térmica,Esporte,5,89.9,Nordeste,Recife,online
+642,2026-08-20,Tênis de corrida,Esporte,3,399.9,Norte,Belém,online
+339,2026-05-14,Monitor 24pol,Eletrônicos,4,899.9,Norte,Belém,ONLINE
+795,2026-10-19,Garrafa térmica,Esporte,2,89.9,Centro-Oeste,Goiânia,Online
+390,2026-05-19,Cadeira de escritório,Casa e Escritório,1,1149.9,Centro-Oeste,Goiânia,online
+104,2026-02-15,Mouse sem fio,Eletrônicos,4,129.9,Sul,Porto Alegre,Loja física
+197,2026-03-28,Mesa de escritório,Casa e Escritório,5,899.9,Sul,Porto Alegre,online
+617,2026-08-02,Garrafa térmica,Esporte,5,89.9,Sul,Curitiba,online
+335,2026-05-28,Notebook,Eletrônicos,4,2899.9,Centro-Oeste,Brasília,Loja Física
+742,2026-09-06,Notebook,Eletrônicos,4,2899.9,Centro-Oeste,Brasília,loja fisica
+551,2026-07-24,Teclado mecânico,Eletrônicos,1,349.9,Norte,Belém,online
+135,2026-02-25,Notebook,Eletrônicos,5,2899.9,Centro-Oeste,Brasília,online
+342,2026-05-01,Mouse sem fio,Eletrônicos,1,129.9,Sudeste,Belo Horizonte,Online
+493,2026-07-07,Mouse sem fio,Eletrônicos,4,129.9,Sul,Curitiba,ONLINE
+193,2026-03-23,Mesa de escritório,Casa e Escritório,2,899.9,Norte,Belém,Online
+143,2026-02-28,Mesa de escritório,Casa e Escritório,3,899.9,Sudeste,São Paulo,online
+411,2026-06-13,Luminária LED,Casa e Escritório,2,119.9,Centro-Oeste,Brasília,Online
+299,2026-04-23,Mouse sem fio,Eletrônicos,5,129.9,Sul,Curitiba,Loja física
+702,2026-09-17,Kit skincare,Beleza,3,149.9,Nordeste,Recife,Loja Física
+302,2026-04-04,Luminária LED,Casa e Escritório,4,119.9,Nordeste,Fortaleza,Loja física
+465,2026-06-17,Teclado mecânico,Eletrônicos,1,349.9,Sul,Curitiba,ONLINE
+552,2026-07-05,Mouse sem fio,Eletrônicos,4,129.9,Centro-Oeste,Goiânia,Loja física
+129,2026-02-24,Kit skincare,Beleza,4,149.9,Sudeste,Campinas,Online
+161,2026-03-05,Mesa de escritório,Casa e Escritório,1,899.9,Sudeste,São Paulo,online
+357,2026-05-26,Teclado mecânico,Eletrônicos,5,349.9,Sudeste,São Paulo,Online
+652,2026-08-21,Notebook,Eletrônicos,1,2899.9,Sul,Porto Alegre,ONLINE
+857,2026-11-26,Garrafa térmica,Esporte,3,89.9,Norte,Manaus,Loja Física
+708,2026-09-09,Mochila,Esporte,2,219.9,Centro-Oeste,Goiânia,ONLINE
+106,2026-02-04,Monitor 24pol,Eletrônicos,2,899.9,Norte,Manaus,Online
+781,2026-10-22,Mesa de escritório,Casa e Escritório,3,899.9,Nordeste,Fortaleza,Online
+945,2026-12-11,Kit skincare,Beleza,2,149.9,Nordeste,Salvador,Online
+1004,2026-12-10,Monitor 24pol,Eletrônicos,1,899.9,Norte,Belém,online
+236,2026-04-07,Kit skincare,Beleza,3,149.9,Centro-Oeste,Goiânia,online
+659,2026-08-23,Teclado mecânico,Eletrônicos,4,349.9,Norte,Manaus,ONLINE
+86,2026-02-18,Cadeira de escritório,Casa e Escritório,1,1149.9,Centro-Oeste,Brasília,online
+366,2026-05-13,Teclado mecânico,Eletrônicos,3,349.9,Norte,Manaus,Loja física
+923,2026-11-07,Monitor 24pol,Eletrônicos,1,899.9,Nordeste,Recife,loja fisica
+940,2026-11-11,Garrafa térmica,Esporte,2,89.9,Nordeste,Recife,Online
+1015,2026-12-13,Mouse sem fio,Eletrônicos,3,129.9,Nordeste,Recife,Online
+670,2026-09-01,Kit skincare,Beleza,5,149.9,Norte,Belém,loja fisica
+17,2026-01-28,Cadeira de escritório,Casa e Escritório,2,1149.9,Norte,Belém,Loja física
+865,2026-11-20,Cadeira de escritório,Casa e Escritório,5,1149.9,Sul,Porto Alegre,online
+47,2026-01-04,Kit skincare,Beleza,4,149.9,Norte,Belém,Loja física
+764,2026-10-28,Perfume 100ml,Beleza,1,259.9,Sudeste,Belo Horizonte,loja fisica
+573,2026-08-21,Mochila,Esporte,2,219.9,Sul,Porto Alegre,online
+345,2026-05-11,Notebook,Eletrônicos,5,2899.9,Nordeste,Salvador,Loja Física
+130,2026-02-18,Mochila,Esporte,3,219.9,Norte,Belém,ONLINE
+270,2026-04-05,Monitor 24pol,Eletrônicos,2,899.9,Norte,Belém,ONLINE
+752,2026-09-17,Tênis de corrida,Esporte,1,399.9,Sul,Porto Alegre,online
+441,2026-06-15,Monitor 24pol,Eletrônicos,2,899.9,Sul,Curitiba,ONLINE
+882,2026-11-10,Garrafa térmica,Esporte,5,89.9,Sul,Porto Alegre,loja fisica
+95,2026-02-26,Tênis de corrida,Esporte,4,399.9,Norte,Manaus,Loja Física
+469,2026-06-02,Mesa de escritório,Casa e Escritório,3,899.9,Nordeste,Salvador,Loja Física
+718,2026-09-02,Caderno pautado,Papelaria,3,34.9,Nordeste,Salvador,Loja física
+941,2026-11-23,Mouse sem fio,Eletrônicos,4,129.9,Sul,Curitiba,Loja física
+876,2026-11-26,Mochila,Esporte,1,219.9,Sudeste,Belo Horizonte,Loja física
+514,2026-07-13,Monitor 24pol,Eletrônicos,3,899.9,Centro-Oeste,Goiânia,online
+938,2026-11-09,Mouse sem fio,Eletrônicos,1,129.9,Sul,Porto Alegre,Online
+196,2026-03-09,Notebook,Eletrônicos,5,2899.9,Nordeste,Salvador,ONLINE
+779,2026-10-27,Mesa de escritório,Casa e Escritório,1,899.9,Norte,Belém,Loja física
+574,2026-08-22,Monitor 24pol,Eletrônicos,3,899.9,Sudeste,Campinas,Loja física
+333,2026-05-09,Kit skincare,Beleza,2,149.9,Sudeste,Belo Horizonte,Loja Física
+243,2026-04-09,Notebook,Eletrônicos,2,2899.9,Sul,Porto Alegre,loja fisica
+80,2026-02-24,Garrafa térmica,Esporte,5,89.9,Centro-Oeste,Goiânia,loja fisica
+823,2026-10-18,Monitor 24pol,Eletrônicos,5,899.9,Nordeste,Fortaleza,Online
+705,2026-09-08,Mesa de escritório,Casa e Escritório,3,899.9,Norte,Manaus,Online
+44,2026-01-09,Kit skincare,Beleza,4,149.9,Centro-Oeste,Goiânia,Online
+979,2026-12-27,Cadeira de escritório,Casa e Escritório,5,1149.9,Centro-Oeste,Brasília,ONLINE
+21,2026-01-25,Mouse sem fio,Eletrônicos,1,129.9,Centro-Oeste,Brasília,Loja física
+206,2026-03-24,Tênis de corrida,Esporte,5,399.9,Sudeste,São Paulo,loja fisica
+760,2026-10-25,Notebook,Eletrônicos,5,2899.9,Sudeste,Campinas,online
+207,2026-03-07,Notebook,Eletrônicos,4,2899.9,Norte,Manaus,online
+686,2026-09-24,Tênis de corrida,Esporte,3,399.9,Norte,Belém,loja fisica
+92,2026-02-05,Caneta esferográfica (cx),Papelaria,2,24.9,Centro-Oeste,Brasília,loja fisica
+293,2026-04-13,Caderno pautado,Papelaria,4,34.9,Norte,Manaus,ONLINE
+606,2026-08-07,Mochila,Esporte,5,219.9,Sul,Porto Alegre,Online
+151,2026-02-10,Monitor 24pol,Eletrônicos,2,899.9,Sudeste,Belo Horizonte,Loja Física
+855,2026-11-15,Notebook,Eletrônicos,1,2899.9,Nordeste,Recife,Loja física
+83,2026-02-16,Garrafa térmica,Esporte,1,89.9,Centro-Oeste,Goiânia,Loja Física
+88,2026-02-12,Cadeira de escritório,Casa e Escritório,3,1149.9,Sul,Curitiba,Online
+655,2026-08-12,Caneta esferográfica (cx),Papelaria,2,24.9,Sudeste,Belo Horizonte,Online
+142,2026-02-25,Notebook,Eletrônicos,2,2899.9,Centro-Oeste,Brasília,online
+933,2026-11-17,Garrafa térmica,Esporte,1,89.9,Nordeste,Recife,ONLINE
+257,2026-04-28,Tênis de corrida,Esporte,2,399.9,Sudeste,São Paulo,online
+713,2026-09-18,Mouse sem fio,Eletrônicos,2,129.9,Nordeste,Recife,loja fisica
+340,2026-05-28,Caneta esferográfica (cx),Papelaria,3,24.9,Norte,Manaus,ONLINE
+820,2026-10-08,Mesa de escritório,Casa e Escritório,2,899.9,Centro-Oeste,Brasília,Loja física
+1009,2026-12-15,Notebook,Eletrônicos,1,2899.9,Norte,Belém,Online
+763,2026-10-14,Notebook,Eletrônicos,3,2899.9,Centro-Oeste,Goiânia,ONLINE
+40,2026-01-26,Luminária LED,Casa e Escritório,5,119.9,Norte,Belém,loja fisica
+937,2026-11-26,Caderno pautado,Papelaria,2,34.9,Sul,Porto Alegre,ONLINE
+971,2026-12-16,Monitor 24pol,Eletrônicos,2,899.9,Sudeste,Belo Horizonte,Loja física
+85,2026-02-23,Caneta esferográfica (cx),Papelaria,5,24.9,Centro-Oeste,Goiânia,Online
+231,2026-04-09,Teclado mecânico,Eletrônicos,5,349.9,Nordeste,Recife,ONLINE
+547,2026-07-21,Kit skincare,Beleza,5,149.9,Norte,Manaus,Loja Física
+838,2026-10-02,Kit skincare,Beleza,3,149.9,Sudeste,Belo Horizonte,Loja Física
+1032,2026-12-23,Mochila,Esporte,1,219.9,Sul,Curitiba,loja fisica
+787,2026-10-14,Mochila,Esporte,5,219.9,Sudeste,São Paulo,ONLINE
+315,2026-05-22,Mouse sem fio,Eletrônicos,5,129.9,Centro-Oeste,Brasília,online
+393,2026-05-18,Caneta esferográfica (cx),Papelaria,2,24.9,Norte,Manaus,Loja Física
+864,2026-11-19,Cadeira de escritório,Casa e Escritório,3,1149.9,Nordeste,Recife,online
+452,2026-06-08,Mochila,Esporte,1,219.9,Centro-Oeste,Goiânia,ONLINE
+620,2026-08-22,Caneta esferográfica (cx),Papelaria,2,24.9,Nordeste,Fortaleza,ONLINE
+634,2026-08-11,Perfume 100ml,Beleza,2,259.9,Norte,Belém,Online
+944,2026-12-28,Mesa de escritório,Casa e Escritório,5,899.9,Nordeste,Fortaleza,ONLINE
+556,2026-07-25,Monitor 24pol,Eletrônicos,2,899.9,Norte,Belém,loja fisica
+484,2026-07-08,Teclado mecânico,Eletrônicos,3,349.9,Sul,Curitiba,Online
+173,2026-03-06,Monitor 24pol,Eletrônicos,2,899.9,Sudeste,Campinas,online
+198,2026-03-01,Notebook,Eletrônicos,1,2899.9,Centro-Oeste,Brasília,online
+918,2026-11-10,Notebook,Eletrônicos,5,2899.9,Sul,Porto Alegre,ONLINE
+753,2026-10-24,Caneta esferográfica (cx),Papelaria,5,24.9,Sul,Curitiba,online
+879,2026-11-14,Monitor 24pol,Eletrônicos,1,899.9,Norte,Belém,ONLINE
+450,2026-06-11,Monitor 24pol,Eletrônicos,4,899.9,Sudeste,Campinas,ONLINE
+362,2026-05-12,Garrafa térmica,Esporte,3,89.9,Sudeste,São Paulo,ONLINE
+202,2026-03-22,Monitor 24pol,Eletrônicos,3,899.9,Sul,Porto Alegre,online
+141,2026-02-09,Teclado mecânico,Eletrônicos,3,349.9,Nordeste,Fortaleza,Loja Física
+915,2026-11-26,Teclado mecânico,Eletrônicos,2,349.9,Nordeste,Fortaleza,loja fisica
+313,2026-05-01,Tênis de corrida,Esporte,5,399.9,Nordeste,Recife,ONLINE
+49,2026-01-14,Caneta esferográfica (cx),Papelaria,2,24.9,Nordeste,Fortaleza,Loja física
+369,2026-05-19,Mesa de escritório,Casa e Escritório,4,899.9,Sul,Porto Alegre,Loja Física
+931,2026-11-08,Mesa de escritório,Casa e Escritório,5,899.9,Sudeste,São Paulo,Loja Física
+97,2026-02-05,Notebook,Eletrônicos,1,2899.9,Nordeste,Recife,Online
+759,2026-10-25,Luminária LED,Casa e Escritório,2,119.9,Centro-Oeste,Goiânia,ONLINE
+242,2026-04-05,Tênis de corrida,Esporte,2,399.9,Centro-Oeste,Goiânia,loja fisica
+29,2026-01-28,Monitor 24pol,Eletrônicos,1,899.9,Sudeste,Campinas,Loja física
+233,2026-04-03,Cadeira de escritório,Casa e Escritório,3,1149.9,Nordeste,Fortaleza,ONLINE
+443,2026-06-14,Kit skincare,Beleza,3,149.9,Nordeste,Recife,Loja Física
+1038,2026-12-24,Mochila,Esporte,4,219.9,Sudeste,Campinas,Loja Física
+908,2026-11-01,Luminária LED,Casa e Escritório,1,119.9,Norte,Belém,ONLINE
+61,2026-01-04,Mouse sem fio,Eletrônicos,2,129.9,Nordeste,Salvador,Loja física
+13,2026-01-18,Perfume 100ml,Beleza,1,259.9,Sul,Porto Alegre,loja fisica
+892,2026-11-24,Mouse sem fio,Eletrônicos,4,129.9,Sul,Porto Alegre,ONLINE
+1034,2026-12-04,Mouse sem fio,Eletrônicos,1,129.9,Sul,Curitiba,loja fisica
+22,2026-01-14,Monitor 24pol,Eletrônicos,5,899.9,Norte,Belém,Loja física
+717,2026-09-23,Tênis de corrida,Esporte,3,399.9,Norte,Belém,Loja física
+638,2026-08-27,Teclado mecânico,Eletrônicos,2,349.9,Sudeste,Belo Horizonte,Online
+174,2026-03-01,Mesa de escritório,Casa e Escritório,2,899.9,Sul,Porto Alegre,ONLINE
+39,2026-01-13,Caderno pautado,Papelaria,2,34.9,Nordeste,Salvador,Loja Física
+812,2026-10-19,Tênis de corrida,Esporte,3,399.9,Centro-Oeste,Goiânia,Loja Física
+470,2026-06-15,Mochila,Esporte,5,219.9,Nordeste,Fortaleza,loja fisica
+273,2026-04-09,Mochila,Esporte,3,219.9,Norte,Manaus,ONLINE
+350,2026-05-24,Tênis de corrida,Esporte,5,399.9,Sudeste,Campinas,loja fisica
+674,2026-09-21,Garrafa térmica,Esporte,2,-10.0,Centro-Oeste,Brasília,Loja física
+788,2026-10-06,Teclado mecânico,Eletrônicos,4,349.9,Sul,Curitiba,Loja física
+70,2026-01-17,Mesa de escritório,Casa e Escritório,1,899.9,Norte,Belém,Loja física
+816,2026-10-12,Notebook,Eletrônicos,5,2899.9,Sul,Porto Alegre,online
+246,2026-04-17,Luminária LED,Casa e Escritório,2,119.9,Sudeste,Belo Horizonte,loja fisica
+859,2026-11-17,Caderno pautado,Papelaria,2,34.9,Centro-Oeste,Goiânia,Loja física
+330,2026-05-09,Mouse sem fio,Eletrônicos,4,129.9,Sul,Curitiba,Loja Física
+607,2026-08-05,Notebook,Eletrônicos,5,2899.9,Nordeste,Salvador,Loja física
+387,2026-05-25,Monitor 24pol,Eletrônicos,2,899.9,Centro-Oeste,Brasília,Online
+562,2026-07-24,Notebook,Eletrônicos,4,2899.9,Centro-Oeste,Brasília,loja fisica
+303,2026-04-24,Garrafa térmica,Esporte,2,89.9,Sul,Porto Alegre,loja fisica
+890,2026-11-06,Cadeira de escritório,Casa e Escritório,4,1149.9,Sul,Curitiba,Online
+839,2026-10-10,Mochila,Esporte,3,219.9,Nordeste,Recife,loja fisica
+846,2026-10-15,Perfume 100ml,Beleza,5,259.9,Nordeste,Fortaleza,Online
+131,2026-02-05,Tênis de corrida,Esporte,4,399.9,Nordeste,Recife,Loja Física
+584,2026-08-06,Teclado mecânico,Eletrônicos,5,349.9,Nordeste,Salvador,online
+507,2026-07-27,Caderno pautado,Papelaria,5,34.9,Nordeste,Fortaleza,ONLINE
+347,2026-05-21,Caneta esferográfica (cx),Papelaria,4,24.9,Norte,Manaus,Loja Física
+187,2026-03-14,Mouse sem fio,Eletrônicos,1,129.9,Centro-Oeste,Goiânia,Loja Física
+356,2026-05-24,Garrafa térmica,Esporte,4,89.9,Norte,Belém,loja fisica
+811,2026-10-11,Garrafa térmica,Esporte,3,89.9,Sudeste,Belo Horizonte,ONLINE
+439,2026-06-19,Mesa de escritório,Casa e Escritório,3,899.9,Sudeste,Belo Horizonte,online
+698,2026-09-08,Mochila,Esporte,3,219.9,Sudeste,São Paulo,ONLINE
+680,2026-09-24,Garrafa térmica,Esporte,2,89.9,Sul,Curitiba,Loja Física
+775,2026-10-03,Mesa de escritório,Casa e Escritório,5,899.9,Centro-Oeste,Brasília,Online
+909,2026-11-08,Monitor 24pol,Eletrônicos,4,899.9,Sudeste,Belo Horizonte,online
+623,2026-08-07,Caderno pautado,Papelaria,5,34.9,Norte,Manaus,Loja física
+138,2026-02-13,Mouse sem fio,Eletrônicos,3,129.9,Nordeste,Salvador,Loja Física
+529,2026-07-10,Tênis de corrida,Esporte,1,399.9,Centro-Oeste,Goiânia,Loja física
+1014,2026-12-08,Cadeira de escritório,Casa e Escritório,3,1149.9,Nordeste,Salvador,Loja Física
+324,2026-05-26,Tênis de corrida,Esporte,1,399.9,Nordeste,Fortaleza,ONLINE
+881,2026-11-21,Mouse sem fio,Eletrônicos,1,129.9,Norte,Manaus,online
+604,2026-08-17,Tênis de corrida,Esporte,2,399.9,Norte,Manaus,Loja física
+454,2026-06-10,Mouse sem fio,Eletrônicos,3,129.9,Sudeste,Campinas,loja fisica
+934,2026-11-23,Kit skincare,Beleza,2,149.9,Sul,Porto Alegre,loja fisica
+416,2026-06-16,Caderno pautado,Papelaria,4,34.9,Sul,Porto Alegre,Loja Física
+902,2026-11-02,Cadeira de escritório,Casa e Escritório,2,1149.9,Norte,Belém,Loja física
+614,2026-08-21,Garrafa térmica,Esporte,2,89.9,Norte,Belém,ONLINE
+205,2026-03-16,Cadeira de escritório,Casa e Escritório,3,1149.9,Nordeste,Fortaleza,loja fisica
+1002,2026-12-07,Mochila,Esporte,3,219.9,Sudeste,São Paulo,online
+530,2026-07-24,Tênis de corrida,Esporte,1,399.9,Centro-Oeste,Goiânia,ONLINE
+835,2026-10-06,Tênis de corrida,Esporte,4,399.9,Sudeste,Campinas,loja fisica
+328,2026-05-06,Tênis de corrida,Esporte,3,399.9,Sul,Curitiba,ONLINE
+533,2026-07-24,Garrafa térmica,Esporte,3,89.9,Sul,Curitiba,Loja física
+368,2026-05-25,Tênis de corrida,Esporte,2,399.9,Sudeste,Belo Horizonte,online
+401,2026-06-23,Kit skincare,Beleza,5,149.9,Sudeste,Belo Horizonte,Online
+314,2026-05-13,Caneta esferográfica (cx),Papelaria,5,24.9,Sul,Curitiba,loja fisica
+42,2026-01-03,Cadeira de escritório,Casa e Escritório,1,1149.9,Centro-Oeste,Goiânia,online
+352,2026-05-02,Mouse sem fio,Eletrônicos,5,129.9,Centro-Oeste,Brasília,online
+649,2026-08-25,Mochila,Esporte,4,219.9,Nordeste,Fortaleza,ONLINE
+200,2026-03-18,Mochila,Esporte,3,219.9,Centro-Oeste,Brasília,loja fisica
+869,2026-11-02,Garrafa térmica,Esporte,2,89.9,Norte,Belém,ONLINE
+1011,2026-12-28,Luminária LED,Casa e Escritório,2,119.9,Norte,Manaus,Online
+582,2026-08-23,Cadeira de escritório,Casa e Escritório,4,1149.9,Nordeste,Recife,Online
+224,2026-03-06,Monitor 24pol,Eletrônicos,4,899.9,Nordeste,Fortaleza,online
+481,2026-06-02,Notebook,Eletrônicos,3,2899.9,Centro-Oeste,Brasília,Loja Física
+858,2026-11-25,Teclado mecânico,Eletrônicos,3,349.9,Sul,Porto Alegre,Loja Física
+515,2026-07-11,Mouse sem fio,Eletrônicos,1,129.9,Centro-Oeste,Goiânia,online
+861,2026-11-28,Cadeira de escritório,Casa e Escritório,2,1149.9,Nordeste,Salvador,Loja física
+851,2026-11-07,Mouse sem fio,Eletrônicos,4,129.9,Centro-Oeste,Goiânia,Loja Física
+370,2026-05-23,Monitor 24pol,Eletrônicos,4,899.9,Sudeste,Belo Horizonte,online
+777,2026-10-28,Caneta esferográfica (cx),Papelaria,5,24.9,Centro-Oeste,Goiânia,Online
+183,2026-03-09,Perfume 100ml,Beleza,4,259.9,Sul,Porto Alegre,loja fisica
+543,2026-07-23,Garrafa térmica,Esporte,1,89.9,Nordeste,Recife,Loja física
+186,2026-03-07,Caneta esferográfica (cx),Papelaria,2,24.9,Sul,Porto Alegre,Loja Física
+532,2026-07-25,Luminária LED,Casa e Escritório,5,119.9,Sudeste,São Paulo,Online
+133,2026-02-23,Mouse sem fio,Eletrônicos,2,129.9,Sudeste,Belo Horizonte,ONLINE
+550,2026-07-08,Notebook,Eletrônicos,3,2899.9,Centro-Oeste,Brasília,Loja Física
+690,2026-09-14,Mouse sem fio,Eletrônicos,5,129.9,Centro-Oeste,Brasília,online
+746,2026-09-04,Caderno pautado,Papelaria,1,34.9,Sul,Curitiba,Online
+904,2026-11-02,Perfume 100ml,Beleza,5,259.9,Sudeste,São Paulo,Loja física
+235,2026-04-02,Notebook,Eletrônicos,3,2899.9,Norte,Belém,ONLINE
+486,2026-07-14,Mochila,Esporte,5,219.9,Norte,Manaus,Loja física
+853,2026-11-04,Cadeira de escritório,Casa e Escritório,2,1149.9,Sul,Curitiba,Loja física
+20,2026-01-27,Notebook,Eletrônicos,2,2899.9,Sul,Porto Alegre,Online
+408,2026-06-11,Notebook,Eletrônicos,1,2899.9,Sul,Curitiba,Loja Física
+374,2026-05-07,Kit skincare,Beleza,2,149.9,Nordeste,Recife,Online
+561,2026-07-05,Teclado mecânico,Eletrônicos,4,349.9,Sul,Porto Alegre,ONLINE
+896,2026-11-13,Notebook,Eletrônicos,1,2899.9,Sudeste,Campinas,Online
+608,2026-08-13,Garrafa térmica,Esporte,5,89.9,Centro-Oeste,Goiânia,Online
+404,2026-06-15,Mochila,Esporte,4,219.9,Nordeste,Salvador,ONLINE
+984,2026-12-27,Caderno pautado,Papelaria,4,34.9,Sudeste,Belo Horizonte,online
+451,2026-06-07,Caneta esferográfica (cx),Papelaria,5,24.9,Centro-Oeste,Goiânia,online
+943,2026-12-08,Cadeira de escritório,Casa e Escritório,5,1149.9,Nordeste,Recife,Loja Física
+117,2026-02-17,Kit skincare,Beleza,5,149.9,Sudeste,São Paulo,ONLINE
+149,2026-02-08,Tênis de corrida,Esporte,4,399.9,Nordeste,Recife,Loja Física
+748,2026-09-11,Teclado mecânico,Eletrônicos,2,349.9,Centro-Oeste,Goiânia,Loja física
+798,2026-10-18,Notebook,Eletrônicos,4,2899.9,Sudeste,São Paulo,ONLINE
+557,2026-07-05,Mesa de escritório,Casa e Escritório,1,899.9,Sul,Curitiba,loja fisica
+958,2026-12-21,Teclado mecânico,Eletrônicos,4,349.9,Centro-Oeste,Brasília,online
+247,2026-04-27,Mouse sem fio,Eletrônicos,1,129.9,Sul,Curitiba,ONLINE
+218,2026-03-11,Tênis de corrida,Esporte,1,399.9,Centro-Oeste,Brasília,online
+112,2026-02-24,Mochila,Esporte,4,219.9,Centro-Oeste,Brasília,loja fisica
+714,2026-09-03,Tênis de corrida,Esporte,4,399.9,Centro-Oeste,Goiânia,online
+849,2026-11-15,Monitor 24pol,Eletrônicos,4,899.9,Sul,Curitiba,Online
+38,2026-01-28,Caderno pautado,Papelaria,2,34.9,Norte,Belém,Online
+367,2026-05-24,Kit skincare,Beleza,1,149.9,Nordeste,Recife,ONLINE
+119,2026-02-07,Cadeira de escritório,Casa e Escritório,5,1149.9,Sudeste,Belo Horizonte,loja fisica
+790,2026-10-16,Caderno pautado,Papelaria,1,34.9,Sul,Curitiba,Loja Física
+234,2026-04-13,Cadeira de escritório,Casa e Escritório,4,1149.9,Sul,Curitiba,Online
+850,2026-11-08,Perfume 100ml,Beleza,4,259.9,Norte,Manaus,loja fisica
+24,2026-01-02,Caderno pautado,Papelaria,1,34.9,Nordeste,Recife,ONLINE
+259,2026-04-04,Luminária LED,Casa e Escritório,5,119.9,Nordeste,Salvador,online
+310,2026-05-09,Notebook,Eletrônicos,1,2899.9,Norte,Manaus,Online
+603,2026-08-14,Monitor 24pol,Eletrônicos,4,899.9,Sul,Porto Alegre,online
+541,2026-07-15,Teclado mecânico,Eletrônicos,1,0.0,Norte,Manaus,loja fisica
+378,2026-05-21,Notebook,Eletrônicos,4,2899.9,Sudeste,Campinas,online
+419,2026-06-21,Monitor 24pol,Eletrônicos,4,899.9,Norte,Manaus,online
+548,2026-07-09,Notebook,Eletrônicos,3,2899.9,Sudeste,Belo Horizonte,ONLINE
+1010,2026-12-11,Notebook,Eletrônicos,5,2899.9,Nordeste,Salvador,ONLINE
+208,2026-03-20,Perfume 100ml,Beleza,1,259.9,Sudeste,Belo Horizonte,Loja física
+144,2026-02-14,Kit skincare,Beleza,5,149.9,Norte,Manaus,loja fisica
+691,2026-09-25,Cadeira de escritório,Casa e Escritório,2,1149.9,Norte,Belém,ONLINE
+82,2026-02-08,Monitor 24pol,Eletrônicos,4,899.9,Centro-Oeste,Brasília,Loja física
+570,2026-08-24,Teclado mecânico,Eletrônicos,3,349.9,Nordeste,Recife,Online
+980,2026-12-20,Mesa de escritório,Casa e Escritório,3,899.9,Sul,Porto Alegre,loja fisica
+122,2026-02-14,Caneta esferográfica (cx),Papelaria,3,24.9,Sudeste,Belo Horizonte,ONLINE
+455,2026-06-03,Notebook,Eletrônicos,5,2899.9,Nordeste,Salvador,Online
+495,2026-07-13,Cadeira de escritório,Casa e Escritório,4,1149.9,Norte,Belém,ONLINE
+27,2026-01-16,Mesa de escritório,Casa e Escritório,3,899.9,Norte,Belém,online
+501,2026-07-01,Teclado mecânico,Eletrônicos,4,349.9,Norte,Manaus,ONLINE
+755,2026-10-20,Mouse sem fio,Eletrônicos,3,129.9,Nordeste,Recife,loja fisica
+397,2026-06-04,Mesa de escritório,Casa e Escritório,2,899.9,Norte,Belém,online
+772,2026-10-03,Garrafa térmica,Esporte,2,89.9,Sul,Curitiba,online
+921,2026-11-06,Garrafa térmica,Esporte,2,89.9,Norte,Manaus,Loja física
+517,2026-07-20,Cadeira de escritório,Casa e Escritório,4,1149.9,Norte,Manaus,ONLINE
+818,2026-10-02,Tênis de corrida,Esporte,2,399.9,Norte,Belém,online
+590,2026-08-21,Mochila,Esporte,1,219.9,Sul,Curitiba,Loja física
+1005,2026-12-11,Caneta esferográfica (cx),Papelaria,5,24.9,Norte,Manaus,Loja Física
+981,2026-12-18,Mochila,Esporte,3,219.9,Nordeste,Recife,Loja física
+796,2026-10-02,Mesa de escritório,Casa e Escritório,4,899.9,Norte,Belém,Online
+648,2026-08-28,Mochila,Esporte,1,219.9,Centro-Oeste,Goiânia,Online
+319,2026-05-17,Notebook,Eletrônicos,2,2899.9,Norte,Belém,Loja Física
+436,2026-06-23,Cadeira de escritório,Casa e Escritório,3,1149.9,Sudeste,São Paulo,Loja física
+219,2026-03-08,Garrafa térmica,Esporte,2,89.9,Nordeste,Fortaleza,ONLINE
+336,2026-05-08,Mouse sem fio,Eletrônicos,5,129.9,Sudeste,São Paulo,loja fisica
+926,2026-11-02,Perfume 100ml,Beleza,1,259.9,Centro-Oeste,Brasília,online
+807,2026-10-11,Mesa de escritório,Casa e Escritório,1,899.9,Sul,Porto Alegre,online
+297,2026-04-19,Caneta esferográfica (cx),Papelaria,1,24.9,Sul,Curitiba,online
+668,2026-09-21,Tênis de corrida,Esporte,1,399.9,Centro-Oeste,Brasília,Loja física
+856,2026-11-18,Mesa de escritório,Casa e Escritório,2,899.9,Sul,Porto Alegre,online
+1001,2026-12-18,Perfume 100ml,Beleza,5,259.9,Nordeste,Salvador,loja fisica
+762,2026-10-12,Monitor 24pol,Eletrônicos,2,899.9,Sul,Porto Alegre,online
+285,2026-04-05,Kit skincare,Beleza,5,149.9,Norte,Manaus,ONLINE
+23,2026-01-05,Tênis de corrida,Esporte,3,399.9,Norte,Manaus,online
+228,2026-04-21,Tênis de corrida,Esporte,5,399.9,Sul,Curitiba,loja fisica
+721,2026-09-22,Tênis de corrida,Esporte,4,399.9,Norte,Manaus,Online
+3,2026-01-14,Kit skincare,Beleza,5,149.9,Norte,Manaus,online
+446,2026-06-19,Mouse sem fio,Eletrônicos,2,129.9,Norte,Belém,Loja Física
+549,2026-07-14,Mouse sem fio,Eletrônicos,3,129.9,Centro-Oeste,Goiânia,loja fisica
+30,2026-01-13,Cadeira de escritório,Casa e Escritório,5,1149.9,Sudeste,Campinas,loja fisica
+499,2026-07-03,Perfume 100ml,Beleza,3,259.9,Sudeste,Belo Horizonte,ONLINE
+897,2026-11-13,Tênis de corrida,Esporte,3,399.9,Sudeste,São Paulo,Online
+458,2026-06-11,Teclado mecânico,Eletrônicos,3,349.9,Sudeste,Campinas,online
+6,2026-01-14,Tênis de corrida,Esporte,2,399.9,Nordeste,Fortaleza,Loja Física
+891,2026-11-10,Notebook,Eletrônicos,1,2899.9,Sul,Curitiba,Loja física
+806,2026-10-23,Mochila,Esporte,4,219.9,Nordeste,Salvador,ONLINE
+282,2026-04-10,Cadeira de escritório,Casa e Escritório,5,1149.9,Sul,Porto Alegre,Online
+33,2026-01-01,Caderno pautado,Papelaria,3,34.9,Sudeste,São Paulo,loja fisica
+422,2026-06-28,Mochila,Esporte,4,219.9,Sul,Curitiba,loja fisica
+910,2026-11-06,Caderno pautado,Papelaria,1,34.9,Sul,Curitiba,Online
+628,2026-08-17,Monitor 24pol,Eletrônicos,4,899.9,Sudeste,Belo Horizonte,online
+157,2026-03-04,Mesa de escritório,Casa e Escritório,2,899.9,Sul,Curitiba,ONLINE
+565,2026-07-28,Luminária LED,Casa e Escritório,5,119.9,Nordeste,Recife,Loja física
+874,2026-11-17,Caneta esferográfica (cx),Papelaria,2,24.9,Centro-Oeste,Brasília,Online
+520,2026-07-02,Kit skincare,Beleza,4,149.9,Sudeste,São Paulo,Loja Física
+871,2026-11-16,Mochila,Esporte,5,219.9,Norte,Belém,Loja Física
+1000,2026-12-12,Caderno pautado,Papelaria,1,34.9,Norte,Belém,loja fisica
+1013,2026-12-17,Teclado mecânico,Eletrônicos,1,349.9,Sul,Porto Alegre,Online
+587,2026-08-20,Mochila,Esporte,5,219.9,Sudeste,São Paulo,online
+260,2026-04-20,Monitor 24pol,Eletrônicos,5,899.9,Sudeste,Campinas,loja fisica
+298,2026-04-14,Notebook,Eletrônicos,3,2899.9,Nordeste,Recife,Loja física
+656,2026-08-27,Cadeira de escritório,Casa e Escritório,1,1149.9,Norte,Belém,online
+503,2026-07-01,Monitor 24pol,Eletrônicos,5,899.9,Nordeste,Recife,ONLINE
+471,2026-06-11,Teclado mecânico,Eletrônicos,4,349.9,Sul,Porto Alegre,ONLINE
+554,2026-07-16,Tênis de corrida,Esporte,4,399.9,Sul,Curitiba,online
+996,2026-12-08,Luminária LED,Casa e Escritório,3,119.9,Sudeste,Belo Horizonte,online
+11,2026-01-01,Cadeira de escritório,Casa e Escritório,4,1149.9,Nordeste,Recife,loja fisica
+692,2026-09-18,Mesa de escritório,Casa e Escritório,2,899.9,Nordeste,Recife,ONLINE
+8,2026-01-23,Luminária LED,Casa e Escritório,5,119.9,Norte,Manaus,loja fisica
+209,2026-03-14,Monitor 24pol,Eletrônicos,3,899.9,Nordeste,Recife,Loja Física
+661,2026-09-19,Luminária LED,Casa e Escritório,3,119.9,Norte,Belém,loja fisica
+843,2026-10-09,Garrafa térmica,Esporte,4,89.9,Norte,Belém,ONLINE
+376,2026-05-14,Tênis de corrida,Esporte,2,399.9,Nordeste,Recife,loja fisica
+599,2026-08-26,Perfume 100ml,Beleza,1,259.9,Centro-Oeste,Goiânia,ONLINE
+900,2026-11-13,Teclado mecânico,Eletrônicos,5,349.9,Centro-Oeste,Brasília,Online
+834,2026-10-26,Kit skincare,Beleza,5,149.9,Norte,Belém,loja fisica
+415,2026-06-15,Notebook,Eletrônicos,2,2899.9,Centro-Oeste,Brasília,Loja Física
+292,2026-04-12,Mouse sem fio,Eletrônicos,5,129.9,Centro-Oeste,Goiânia,ONLINE
+765,2026-10-13,Teclado mecânico,Eletrônicos,3,349.9,Centro-Oeste,Brasília,Loja física
+50,2026-01-21,Tênis de corrida,Esporte,1,399.9,Sudeste,São Paulo,loja fisica
+889,2026-11-08,Teclado mecânico,Eletrônicos,2,349.9,Sul,Curitiba,Loja Física
+687,2026-09-27,Tênis de corrida,Esporte,3,399.9,Nordeste,Recife,Loja Física
+610,2026-08-05,Cadeira de escritório,Casa e Escritório,4,1149.9,Centro-Oeste,Brasília,Loja física
+728,2026-09-05,Teclado mecânico,Eletrônicos,3,349.9,Centro-Oeste,Goiânia,Loja Física
+449,2026-06-21,Mouse sem fio,Eletrônicos,5,129.9,Centro-Oeste,Goiânia,online
+53,2026-01-26,Luminária LED,Casa e Escritório,2,119.9,Norte,Belém,Online
+309,2026-04-03,Caderno pautado,Papelaria,5,34.9,Sudeste,São Paulo,ONLINE
+316,2026-05-08,Perfume 100ml,Beleza,1,259.9,Norte,Manaus,ONLINE
+489,2026-07-13,Kit skincare,Beleza,1,149.9,Sul,Porto Alegre,ONLINE
+592,2026-08-04,Mesa de escritório,Casa e Escritório,3,899.9,Nordeste,Fortaleza,Online
+743,2026-09-27,Mesa de escritório,Casa e Escritório,5,899.9,Nordeste,Fortaleza,Loja física
+392,2026-05-26,Garrafa térmica,Esporte,2,89.9,Norte,Manaus,Online
+1020,2026-12-19,Caneta esferográfica (cx),Papelaria,5,24.9,Sul,Curitiba,Loja Física
+502,2026-07-02,Notebook,Eletrônicos,1,2899.9,Nordeste,Fortaleza,online
+120,2026-02-06,Mochila,Esporte,1,219.9,Nordeste,Recife,Loja física
+196,2026-03-09,Notebook,Eletrônicos,5,2899.9,Nordeste,Salvador,ONLINE
+395,2026-06-02,Cadeira de escritório,Casa e Escritório,5,1149.9,Centro-Oeste,Goiânia,Loja Física
+1,2026-01-22,Perfume 100ml,Beleza,5,259.9,Centro-Oeste,Goiânia,online
+654,2026-08-16,Kit skincare,Beleza,4,149.9,Sudeste,Campinas,online
+528,2026-07-02,Mesa de escritório,Casa e Escritório,2,899.9,Centro-Oeste,Goiânia,online
+640,2026-08-19,Teclado mecânico,Eletrônicos,3,349.9,Sul,Curitiba,loja fisica
+87,2026-02-10,Garrafa térmica,Esporte,4,89.9,Sul,Porto Alegre,online
+172,2026-03-03,Perfume 100ml,Beleza,2,259.9,Norte,Belém,Loja física
+829,2026-10-12,Cadeira de escritório,Casa e Escritório,4,1149.9,Nordeste,Recife,Loja Física
+866,2026-11-24,Monitor 24pol,Eletrônicos,1,899.9,Norte,Manaus,loja fisica
+28,2026-01-21,Garrafa térmica,Esporte,2,89.9,Sudeste,São Paulo,loja fisica
+786,2026-10-06,Mouse sem fio,Eletrônicos,3,129.9,Centro-Oeste,Brasília,online
+747,2026-09-15,Cadeira de escritório,Casa e Escritório,2,1149.9,Norte,Belém,Loja Física
+511,2026-07-07,Caneta esferográfica (cx),Papelaria,4,24.9,Nordeste,Salvador,ONLINE
+749,2026-09-15,Teclado mecânico,Eletrônicos,4,349.9,Nordeste,Fortaleza,ONLINE
+663,2026-09-01,Monitor 24pol,Eletrônicos,4,899.9,Sul,Porto Alegre,Loja Física
+694,2026-09-09,Notebook,Eletrônicos,1,2899.9,Sudeste,Belo Horizonte,online
+492,2026-07-15,Kit skincare,Beleza,2,149.9,Sudeste,São Paulo,Loja física
+580,2026-08-01,Monitor 24pol,Eletrônicos,5,899.9,Centro-Oeste,Brasília,Loja Física
+737,2026-09-26,Tênis de corrida,Esporte,3,399.9,Sul,Porto Alegre,loja fisica
+253,2026-04-28,Notebook,Eletrônicos,1,2899.9,Norte,Manaus,Online
+553,2026-07-08,Perfume 100ml,Beleza,2,259.9,Norte,Belém,loja fisica
+960,2026-12-20,Mesa de escritório,Casa e Escritório,5,899.9,Norte,Manaus,online
+936,2026-11-03,Mouse sem fio,Eletrônicos,3,129.9,Norte,Manaus,online
+773,2026-10-10,Garrafa térmica,Esporte,3,89.9,Nordeste,Salvador,loja fisica
+132,2026-02-22,Mesa de escritório,Casa e Escritório,5,899.9,Nordeste,Salvador,Loja física
+700,2026-09-27,Kit skincare,Beleza,4,149.9,Sudeste,Campinas,Loja física
+627,2026-08-28,Monitor 24pol,Eletrônicos,2,899.9,Centro-Oeste,Goiânia,online
+709,2026-09-27,Perfume 100ml,Beleza,1,259.9,Sudeste,Belo Horizonte,Loja física
+566,2026-08-09,Kit skincare,Beleza,1,149.9,Sul,Curitiba,loja fisica
+126,2026-02-17,Notebook,Eletrônicos,2,2899.9,Sul,Porto Alegre,online
+10,2026-01-28,Notebook,Eletrônicos,4,2899.9,Sudeste,São Paulo,Loja Física
+79,2026-02-13,Cadeira de escritório,Casa e Escritório,1,1149.9,Nordeste,Fortaleza,Loja física
+914,2026-11-14,Mochila,Esporte,2,219.9,Nordeste,Fortaleza,ONLINE
+809,2026-10-11,Caneta esferográfica (cx),Papelaria,2,24.9,Sudeste,Belo Horizonte,loja fisica
+544,2026-07-24,Caderno pautado,Papelaria,3,34.9,Sul,Curitiba,Online
+485,2026-07-24,Monitor 24pol,Eletrônicos,5,899.9,Centro-Oeste,Goiânia,online
+972,2026-12-05,Mochila,Esporte,5,219.9,Sul,Porto Alegre,Loja Física
+588,2026-08-04,Cadeira de escritório,Casa e Escritório,4,1149.9,Nordeste,Recife,Loja física
+55,2026-01-16,Monitor 24pol,Eletrônicos,2,899.9,Nordeste,Fortaleza,Online
+389,2026-05-20,Teclado mecânico,Eletrônicos,2,349.9,Nordeste,Recife,Loja Física
+671,2026-09-26,Caderno pautado,Papelaria,3,34.9,Centro-Oeste,Brasília,Online
+353,2026-05-25,Notebook,Eletrônicos,1,2899.9,Sudeste,Belo Horizonte,Loja física
+488,2026-07-09,Notebook,Eletrônicos,3,2899.9,Nordeste,Recife,Loja física
+567,2026-08-25,Notebook,Eletrônicos,1,2899.9,Norte,Manaus,Online
+894,2026-11-10,Caderno pautado,Papelaria,1,34.9,Sul,Porto Alegre,Loja física
+251,2026-04-11,Notebook,Eletrônicos,5,2899.9,Sul,Curitiba,Loja física
+444,2026-06-07,Luminária LED,Casa e Escritório,5,119.9,Nordeste,Fortaleza,Loja Física
+841,2026-10-28,Mouse sem fio,Eletrônicos,3,129.9,Sudeste,Campinas,ONLINE
+166,2026-03-02,Teclado mecânico,Eletrônicos,5,349.9,Sudeste,Belo Horizonte,Online
+506,2026-07-04,Perfume 100ml,Beleza,4,259.9,Norte,Belém,Online
+265,2026-04-17,Garrafa térmica,Esporte,5,89.9,Centro-Oeste,Goiânia,Loja Física
+52,2026-01-20,Monitor 24pol,Eletrônicos,5,899.9,Norte,Belém,loja fisica
+108,2026-02-15,Monitor 24pol,Eletrônicos,3,899.9,Norte,Belém,ONLINE
+60,2026-01-01,Caneta esferográfica (cx),Papelaria,1,24.9,Norte,Belém,Loja física
+805,2026-10-02,Caderno pautado,Papelaria,5,34.9,Norte,Manaus,Online
+848,2026-11-15,Perfume 100ml,Beleza,1,259.9,Sul,Porto Alegre,loja fisica
+479,2025-12-31,Cadeira de escritório,Casa e Escritório,1,1149.9,Centro-Oeste,Brasília,Loja Física
+598,2026-08-14,Notebook,Eletrônicos,1,2899.9,Norte,Belém,Online
+1007,2026-12-08,Luminária LED,Casa e Escritório,3,119.9,Sul,Curitiba,Loja física
+500,2026-07-06,Perfume 100ml,Beleza,5,259.9,Sul,Porto Alegre,Loja Física
+182,2026-03-17,Tênis de corrida,Esporte,4,399.9,Norte,Manaus,ONLINE
+81,2026-02-07,Cadeira de escritório,Casa e Escritório,3,1149.9,Centro-Oeste,Brasília,Loja Física
+467,2026-06-03,Garrafa térmica,Esporte,4,89.9,Nordeste,Salvador,Online
+970,2026-12-15,Luminária LED,Casa e Escritório,4,119.9,Sudeste,São Paulo,Loja Física
+712,2026-09-01,Cadeira de escritório,Casa e Escritório,1,1149.9,Norte,Belém,Loja física
+750,2026-09-21,Perfume 100ml,Beleza,1,259.9,Sul,Curitiba,Loja física
+744,2026-09-21,Kit skincare,Beleza,5,149.9,Norte,Belém,ONLINE
+199,2026-03-27,Tênis de corrida,Esporte,3,399.9,Sudeste,São Paulo,Loja física
+883,2026-11-18,Teclado mecânico,Eletrônicos,1,349.9,Sul,Curitiba,Loja Física
+1031,2026-12-15,Mouse sem fio,Eletrônicos,1,129.9,Sul,Porto Alegre,Online
+280,2026-04-10,Garrafa térmica,Esporte,3,89.9,Nordeste,Recife,Loja física
+332,2026-05-15,Mesa de escritório,Casa e Escritório,2,899.9,Sudeste,Belo Horizonte,Online
+995,2026-12-27,Monitor 24pol,Eletrônicos,3,899.9,Sul,Porto Alegre,Loja Física
+191,2026-03-08,Caderno pautado,Papelaria,1,34.9,Centro-Oeste,Goiânia,Loja física
+964,2026-12-23,Caderno pautado,Papelaria,1,34.9,Nordeste,Fortaleza,loja fisica
+535,2026-07-22,Teclado mecânico,Eletrônicos,2,349.9,Norte,Manaus,Loja Física
+223,2026-03-20,Monitor 24pol,Eletrônicos,5,899.9,Norte,Manaus,ONLINE
+115,2026-02-17,Mouse sem fio,Eletrônicos,1,129.9,Norte,Belém,online
+152,2026-03-18,Teclado mecânico,Eletrônicos,3,349.9,Nordeste,Salvador,Loja Física
+461,2026-06-21,Tênis de corrida,Esporte,1,399.9,Centro-Oeste,Brasília,Online
+689,2026-09-24,Kit skincare,Beleza,1,149.9,Norte,Manaus,ONLINE
+188,2026-03-17,Mesa de escritório,Casa e Escritório,2,899.9,Nordeste,Salvador,Loja física
+74,2026-01-22,Notebook,Eletrônicos,3,2899.9,Nordeste,Fortaleza,Loja Física
+730,2026-09-02,Mesa de escritório,Casa e Escritório,5,899.9,Nordeste,Salvador,loja fisica
+978,2026-12-27,Perfume 100ml,Beleza,2,259.9,Norte,Manaus,loja fisica
+241,2026-04-19,Tênis de corrida,Esporte,2,399.9,Norte,Manaus,Loja Física
+146,2026-02-20,Mouse sem fio,Eletrônicos,5,129.9,Nordeste,Recife,loja fisica
+563,2026-07-25,Caneta esferográfica (cx),Papelaria,3,24.9,Centro-Oeste,Brasília,Loja física
+256,2026-04-19,Kit skincare,Beleza,1,149.9,Sudeste,Campinas,Loja física
+954,2026-12-10,Monitor 24pol,Eletrônicos,1,899.9,Nordeste,Salvador,Loja física
+96,2026-02-07,Caderno pautado,Papelaria,5,34.9,Sudeste,Belo Horizonte,loja fisica
+611,2026-08-23,Mesa de escritório,Casa e Escritório,2,899.9,Sudeste,Campinas,Loja Física
+720,2026-09-25,Mochila,Esporte,3,219.9,Nordeste,Fortaleza,online
+372,2026-05-11,Mochila,Esporte,3,219.9,Nordeste,Salvador,online
+371,2026-05-25,Tênis de corrida,Esporte,4,399.9,Centro-Oeste,Brasília,online
+516,2026-07-02,Mouse sem fio,Eletrônicos,5,129.9,Nordeste,Salvador,Loja física
+413,2026-06-01,Caderno pautado,Papelaria,5,34.9,Nordeste,Salvador,loja fisica
+494,2026-07-20,Luminária LED,Casa e Escritório,5,119.9,Centro-Oeste,Goiânia,ONLINE
+639,2026-08-04,Garrafa térmica,Esporte,3,89.9,Nordeste,Fortaleza,online
+801,2026-10-10,Tênis de corrida,Esporte,1,399.9,Sudeste,Belo Horizonte,Loja física
+162,2026-03-13,Kit skincare,Beleza,4,149.9,Sul,Curitiba,Online
+942,2025-11-15,Mouse sem fio,Eletrônicos,4,129.9,Nordeste,Fortaleza,online
+427,2026-06-15,Cadeira de escritório,Casa e Escritório,1,1149.9,Sudeste,Belo Horizonte,Loja Física
+244,2026-04-28,Monitor 24pol,Eletrônicos,3,899.9,Nordeste,Salvador,online
+681,2026-09-13,Caneta esferográfica (cx),Papelaria,1,24.9,Norte,Manaus,loja fisica
+344,2026-05-25,Caderno pautado,Papelaria,5,34.9,Sul,Porto Alegre,online
+955,2026-12-07,Cadeira de escritório,Casa e Escritório,4,1149.9,Sudeste,Belo Horizonte,Loja Física
+510,2026-07-19,Mouse sem fio,Eletrônicos,1,129.9,Sudeste,São Paulo,online
+707,2026-09-12,Tênis de corrida,Esporte,4,399.9,Sudeste,Campinas,loja fisica
+57,2026-01-27,Mouse sem fio,Eletrônicos,5,129.9,Sudeste,Campinas,Loja física
+423,2026-06-12,Notebook,Eletrônicos,2,2899.9,Sul,Curitiba,online
+150,2026-02-15,Mesa de escritório,Casa e Escritório,5,899.9,Nordeste,Salvador,Loja física
+534,2026-07-24,Notebook,Eletrônicos,4,2899.9,Norte,Belém,ONLINE
+184,2026-03-05,Tênis de corrida,Esporte,2,399.9,Nordeste,Fortaleza,ONLINE
+1025,2026-12-12,Notebook,Eletrônicos,4,2899.9,Sul,Porto Alegre,Loja física
+947,2026-12-16,Notebook,Eletrônicos,1,2899.9,Sudeste,Campinas,Loja Física
+952,2026-12-19,Tênis de corrida,Esporte,1,399.9,Norte,Manaus,online
+824,2026-10-20,Perfume 100ml,Beleza,5,259.9,Sudeste,Campinas,online
+110,2026-02-07,Notebook,Eletrônicos,5,2899.9,Sul,Porto Alegre,ONLINE
+394,2026-06-19,Garrafa térmica,Esporte,2,89.9,Norte,Belém,online
+819,2026-10-21,Tênis de corrida,Esporte,2,399.9,Centro-Oeste,Brasília,Loja Física
+457,2026-06-18,Perfume 100ml,Beleza,3,259.9,Centro-Oeste,Goiânia,Loja Física
+361,2026-05-28,Mochila,Esporte,3,219.9,Sudeste,Belo Horizonte,Online
+710,2026-09-07,Caderno pautado,Papelaria,4,34.9,Sul,Porto Alegre,Loja Física
+440,2026-06-02,Teclado mecânico,Eletrônicos,4,349.9,Sudeste,Campinas,online
+175,2026-03-24,Mochila,Esporte,1,219.9,Norte,Manaus,ONLINE
